@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-28T06:21:32.380243+00:00",
+  "updated": "2026-11-29T06:17:42.397269+00:00",
   "tips": [
+    {
+      "id": "deep-work",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "year": 2016,
+      "topic": "Productiviteit",
+      "description": "Bespreekt hoe ononderbroken concentratie helpt bij complex kenniswerk.",
+      "relevance": "Relevant voor analyses en strategische Finance-projecten.",
+      "url": "https://openlibrary.org/search?q=Deep%20Work%20Cal%20Newport",
+      "date": "2026-11-29",
+      "book_id": "deepwork|calnewport"
+    },
     {
       "id": "playing-to-win",
       "title": "Playing to Win",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Antifragile%20Nassim%20Nicholas%20Taleb",
       "date": "2026-11-23",
       "book_id": "antifragile|nassimnicholastaleb"
-    },
-    {
-      "id": "the-ai-savvy-leader",
-      "title": "The AI-Savvy Leader",
-      "author": "David De Cremer",
-      "year": 2024,
-      "topic": "AI",
-      "description": "Praktische reflectie op leiderschap, menselijke verantwoordelijkheid en organisatieverandering bij AI.",
-      "relevance": "Helpt bij het verantwoord invoeren van AI binnen teams.",
-      "url": "https://openlibrary.org/search?q=The%20AI-Savvy%20Leader%20David%20De%20Cremer",
-      "date": "2026-11-22",
-      "book_id": "theaisavvyleader|daviddecremer"
     }
   ],
   "seen": [
@@ -138,6 +138,10 @@
     {
       "id": "playingtowin|aglafleyenrogerlmartin",
       "date": "2026-11-28"
+    },
+    {
+      "id": "deepwork|calnewport",
+      "date": "2026-11-29"
     }
   ]
 }
