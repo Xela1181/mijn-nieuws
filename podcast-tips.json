@@ -1,6 +1,17 @@
 {
-  "updated": "2026-11-28T05:59:20.887857+00:00",
+  "updated": "2026-11-29T04:20:01.651231+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "How a record El Niño is hitting your wallet",
+      "description": "Today we're bringing you an episode from our friends at Short Wave on the economic toll this year's El Niño could have. Peru's anchovy industry, the largest single-species fishery in the world, is being rocked by the ongoing El Niño . It's not the first time the fishery has been ",
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20How%20a%20record%20El%20Ni%C3%B1o%20is%20hitting%20your%20wallet",
+      "published": "2026-11-27T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|how a record el niño is hitting your wallet",
+      "date": "2026-11-29"
+    },
     {
       "podcast": "Hard Fork",
       "title": "How A.I. Is Transforming Mathematics",
@@ -55,17 +66,6 @@
       "published": "2026-11-23T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|how american money is changing europe's defense strategy",
       "date": "2026-11-24"
-    },
-    {
-      "podcast": "Hard Fork",
-      "title": "G.T.A. VI Is a Monumental Human Achievement",
-      "description": "This week, Max is joined by Erin Griffith and Mike Isaac to talk with the reporter Joseph Bernstein about the blockbuster new Grand Theft Auto release. The group breaks down what Joe saw during his early access to the game, what the game says about the current tech moment and why",
-      "url": "https://www.nytimes.com/column/hard-fork",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%20G.T.A.%20VI%20Is%20a%20Monumental%20Human%20Achievement",
-      "published": "2026-11-20T11:00:00+00:00",
-      "episode_id": "Hard Fork|g.t.a. vi is a monumental human achievement",
-      "date": "2026-11-22"
     }
   ],
   "seen": [
@@ -168,6 +168,10 @@
     {
       "id": "Hard Fork|how a.i. is transforming mathematics",
       "date": "2026-11-28"
+    },
+    {
+      "id": "The Indicator from Planet Money|how a record el niño is hitting your wallet",
+      "date": "2026-11-29"
     }
   ]
 }
