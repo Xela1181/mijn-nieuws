@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-29T06:17:42.397269+00:00",
+  "updated": "2026-11-30T06:41:51.100768+00:00",
   "tips": [
+    {
+      "id": "financial-intelligence",
+      "title": "Financial Intelligence",
+      "author": "Karen Berman en Joe Knight",
+      "year": 2006,
+      "topic": "Finance",
+      "description": "Maakt financiële verslaggeving, ratio's en de economische betekenis van cijfers toegankelijk.",
+      "relevance": "Interessant als communicatiemiddel richting niet-financiële managers.",
+      "url": "https://openlibrary.org/search?q=Financial%20Intelligence%20Karen%20Berman%20en%20Joe%20Knight",
+      "date": "2026-11-30",
+      "book_id": "financialintelligence|karenbermanenjoeknight"
+    },
     {
       "id": "deep-work",
       "title": "Deep Work",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Prediction%20Machines%20Ajay%20Agrawal%2C%20Joshua%20Gans%20en%20Avi%20Goldfarb",
       "date": "2026-11-24",
       "book_id": "predictionmachines|ajayagrawaljoshuagansenavigoldfarb"
-    },
-    {
-      "id": "antifragile",
-      "title": "Antifragile",
-      "author": "Nassim Nicholas Taleb",
-      "year": 2012,
-      "topic": "Risico",
-      "description": "Verkent hoe systemen niet alleen bestand kunnen zijn tegen schokken, maar er soms sterker door worden.",
-      "relevance": "Inspireert robuuste scenario's en governance.",
-      "url": "https://openlibrary.org/search?q=Antifragile%20Nassim%20Nicholas%20Taleb",
-      "date": "2026-11-23",
-      "book_id": "antifragile|nassimnicholastaleb"
     }
   ],
   "seen": [
@@ -142,6 +142,10 @@
     {
       "id": "deepwork|calnewport",
       "date": "2026-11-29"
+    },
+    {
+      "id": "financialintelligence|karenbermanenjoeknight",
+      "date": "2026-11-30"
     }
   ]
 }
