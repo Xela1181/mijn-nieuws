@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-30T06:41:51.100768+00:00",
+  "updated": "2026-12-01T07:41:17.313340+00:00",
   "tips": [
+    {
+      "id": "the-psychology-of-money",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "year": 2020,
+      "topic": "Beleggen",
+      "description": "Laat zien hoe gedrag, verwachtingen en risico-inschatting financiële uitkomsten bepalen.",
+      "relevance": "Relevant voor langetermijnbeleggen en financiële keuzes.",
+      "url": "https://openlibrary.org/search?q=The%20Psychology%20of%20Money%20Morgan%20Housel",
+      "date": "2026-12-01",
+      "book_id": "thepsychologyofmoney|morganhousel"
+    },
     {
       "id": "financial-intelligence",
       "title": "Financial Intelligence",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Decisive%20Chip%20Heath%20en%20Dan%20Heath",
       "date": "2026-11-25",
       "book_id": "decisive|chipheathendanheath"
-    },
-    {
-      "id": "prediction-machines",
-      "title": "Prediction Machines",
-      "author": "Ajay Agrawal, Joshua Gans en Avi Goldfarb",
-      "year": 2018,
-      "topic": "AI",
-      "description": "Verklaart AI vanuit de dalende kosten van voorspellen en de gevolgen daarvan voor bedrijfsprocessen.",
-      "relevance": "Geeft een helder kader voor forecasting en beslisondersteuning.",
-      "url": "https://openlibrary.org/search?q=Prediction%20Machines%20Ajay%20Agrawal%2C%20Joshua%20Gans%20en%20Avi%20Goldfarb",
-      "date": "2026-11-24",
-      "book_id": "predictionmachines|ajayagrawaljoshuagansenavigoldfarb"
     }
   ],
   "seen": [
@@ -146,6 +146,10 @@
     {
       "id": "financialintelligence|karenbermanenjoeknight",
       "date": "2026-11-30"
+    },
+    {
+      "id": "thepsychologyofmoney|morganhousel",
+      "date": "2026-12-01"
     }
   ]
 }
