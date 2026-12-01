@@ -1,6 +1,17 @@
 {
-  "updated": "2026-11-30T05:18:15.420288+00:00",
+  "updated": "2026-12-01T05:24:42.739933+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "The Killing of an Invasive Deer",
+      "description": "What happens when an ecological problem becomes big business? On today’s episode: Inside Maui’s booming venison biz, where invasive deer are becoming a hot commodity. Fact checking by Sierra Juarez . Your Next Listen – The cost of saving a species –Over 2,000 episodes in our arch",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20The%20Killing%20of%20an%20Invasive%20Deer",
+      "published": "2026-11-30T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|the killing of an invasive deer",
+      "date": "2026-12-01"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "How a record El Niño is hitting your wallet",
@@ -55,17 +66,6 @@
       "published": "2026-11-24T01:09:59+00:00",
       "episode_id": "Hard Fork|trump's mission to get jensen huang back at nvidia",
       "date": "2026-11-25"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "How American money is changing Europe's defense strategy",
-      "description": "European Union countries are boosting their defense spending while billions of dollars in private American investment pour in. But does all this cash lead to a stronger, better defended Europe? Fact checking by Sierra Juarez . Your Next Listen – Why the US is losing the drone war",
-      "url": "https://www.npr.org/2026/11/23/nx-s1-6048592/how-american-money-is-changing-europes-defense-strategy",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20How%20American%20money%20is%20changing%20Europe%27s%20defense%20strategy",
-      "published": "2026-11-23T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|how american money is changing europe's defense strategy",
-      "date": "2026-11-24"
     }
   ],
   "seen": [
@@ -172,6 +172,10 @@
     {
       "id": "The Indicator from Planet Money|how a record el niño is hitting your wallet",
       "date": "2026-11-29"
+    },
+    {
+      "id": "The Indicator from Planet Money|the killing of an invasive deer",
+      "date": "2026-12-01"
     }
   ]
 }
