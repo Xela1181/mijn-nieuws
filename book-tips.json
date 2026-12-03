@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-01T07:41:17.313340+00:00",
+  "updated": "2026-12-03T05:21:11.249967+00:00",
   "tips": [
+    {
+      "id": "the-black-swan",
+      "title": "The Black Swan",
+      "author": "Nassim Nicholas Taleb",
+      "year": 2007,
+      "topic": "Risico",
+      "description": "Onderzoekt de impact van zeldzame gebeurtenissen en de beperkingen van voorspellingen.",
+      "relevance": "Relevant voor stresstests en risicomanagement.",
+      "url": "https://openlibrary.org/search?q=The%20Black%20Swan%20Nassim%20Nicholas%20Taleb",
+      "date": "2026-12-03",
+      "book_id": "theblackswan|nassimnicholastaleb"
+    },
     {
       "id": "the-psychology-of-money",
       "title": "The Psychology of Money",
@@ -60,30 +72,6 @@
       "url": "https://openlibrary.org/search?q=A%20Random%20Walk%20Down%20Wall%20Street%20Burton%20G.%20Malkiel",
       "date": "2026-11-27",
       "book_id": "arandomwalkdownwallstreet|burtongmalkiel"
-    },
-    {
-      "id": "the-effective-executive",
-      "title": "The Effective Executive",
-      "author": "Peter F. Drucker",
-      "year": 1967,
-      "topic": "Leiderschap",
-      "description": "Richt zich op tijd, prioriteiten, besluitvorming en het leveren van resultaten.",
-      "relevance": "Sterk voor persoonlijke effectiviteit in een brede managementrol.",
-      "url": "https://openlibrary.org/search?q=The%20Effective%20Executive%20Peter%20F.%20Drucker",
-      "date": "2026-11-26",
-      "book_id": "theeffectiveexecutive|peterfdrucker"
-    },
-    {
-      "id": "decisive",
-      "title": "Decisive",
-      "author": "Chip Heath en Dan Heath",
-      "year": 2013,
-      "topic": "Besluitvorming",
-      "description": "Biedt technieken om denkfouten te vermijden en betere keuzes te maken.",
-      "relevance": "Nuttig bij scenarioanalyse en investeringsafwegingen.",
-      "url": "https://openlibrary.org/search?q=Decisive%20Chip%20Heath%20en%20Dan%20Heath",
-      "date": "2026-11-25",
-      "book_id": "decisive|chipheathendanheath"
     }
   ],
   "seen": [
@@ -150,6 +138,10 @@
     {
       "id": "thepsychologyofmoney|morganhousel",
       "date": "2026-12-01"
+    },
+    {
+      "id": "theblackswan|nassimnicholastaleb",
+      "date": "2026-12-03"
     }
   ]
 }
