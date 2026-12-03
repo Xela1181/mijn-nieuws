@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-01T05:24:42.739933+00:00",
+  "updated": "2026-12-03T02:36:12.405338+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
+      "description": "It’s time for another Indicator Quiz! On today’s quiz, we’re testing an econ teacher who moonlights as a DJ. Interested in being a contestant on our next Indicator Quiz? Email us your name and phone number to indicator@npr.org and put \"Indicator Quiz\" in the subject. Fact checkin",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059392/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Data%20center%20backlash%2C%20GTA%20VI%2C%20and%20an%20econ%20teacher%20from%20Jersey",
+      "published": "2026-12-01T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|data center backlash, gta vi, and an econ teacher from jersey",
+      "date": "2026-12-03"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "The Killing of an Invasive Deer",
@@ -44,28 +55,6 @@
       "published": "2026-11-24T08:00:07+00:00",
       "episode_id": "The Indicator from Planet Money|is jensen huang too big to fail?",
       "date": "2026-11-27"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Sorry, even store brands are expensive now",
-      "description": "Why have prices for budget groceries risen faster than name brands? Meet cheapflation. Fact checking by Sierra Juarez . Your Next Listen – Go ask ALICE about grocery prices –Over 2,000 episodes in our archive on the NPR App Connect with The Indicator from Planet Money – The Indic",
-      "url": "https://www.npr.org/2026/11/25/nx-s1-6053235/sorry-even-store-brands-are-expensive-now",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Sorry%2C%20even%20store%20brands%20are%20expensive%20now",
-      "published": "2026-11-25T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|sorry, even store brands are expensive now",
-      "date": "2026-11-26"
-    },
-    {
-      "podcast": "Hard Fork",
-      "title": "Trump's Mission to Get Jensen Huang Back at Nvidia",
-      "description": "Nvidia shocked the world this morning when it announced it would be reinstating Jensen Huang as its chief executive. Max Read, our guest host of “Hard Fork,” called two reporters to make sense of the news: Stephen Witt, who wrote a biography of Jensen Huang called \"The Thinking M",
-      "url": "https://www.nytimes.com/column/hard-fork",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%20Trump%27s%20Mission%20to%20Get%20Jensen%20Huang%20Back%20at%20Nvidia",
-      "published": "2026-11-24T01:09:59+00:00",
-      "episode_id": "Hard Fork|trump's mission to get jensen huang back at nvidia",
-      "date": "2026-11-25"
     }
   ],
   "seen": [
@@ -176,6 +165,10 @@
     {
       "id": "The Indicator from Planet Money|the killing of an invasive deer",
       "date": "2026-12-01"
+    },
+    {
+      "id": "The Indicator from Planet Money|data center backlash, gta vi, and an econ teacher from jersey",
+      "date": "2026-12-03"
     }
   ]
 }
