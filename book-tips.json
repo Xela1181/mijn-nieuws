@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-03T05:21:11.249967+00:00",
+  "updated": "2026-12-04T06:09:53.024781+00:00",
   "tips": [
+    {
+      "id": "turn-the-ship-around",
+      "title": "Turn the Ship Around!",
+      "author": "L. David Marquet",
+      "year": 2012,
+      "topic": "Leiderschap",
+      "description": "Laat zien hoe verantwoordelijkheid en besluitvorming lager in een organisatie kunnen worden gelegd.",
+      "relevance": "Interessant voor eigenaarschap en teamontwikkeling.",
+      "url": "https://openlibrary.org/search?q=Turn%20the%20Ship%20Around!%20L.%20David%20Marquet",
+      "date": "2026-12-04",
+      "book_id": "turntheshiparound|ldavidmarquet"
+    },
     {
       "id": "the-black-swan",
       "title": "The Black Swan",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=Playing%20to%20Win%20A.G.%20Lafley%20en%20Roger%20L.%20Martin",
       "date": "2026-11-28",
       "book_id": "playingtowin|aglafleyenrogerlmartin"
-    },
-    {
-      "id": "a-random-walk-down-wall-street",
-      "title": "A Random Walk Down Wall Street",
-      "author": "Burton G. Malkiel",
-      "year": 1973,
-      "topic": "Beleggen",
-      "description": "Legt marktwerking, spreiding en de argumenten voor passief beleggen uit.",
-      "relevance": "Past bij de combinatie van ETF's en individuele aandelen.",
-      "url": "https://openlibrary.org/search?q=A%20Random%20Walk%20Down%20Wall%20Street%20Burton%20G.%20Malkiel",
-      "date": "2026-11-27",
-      "book_id": "arandomwalkdownwallstreet|burtongmalkiel"
     }
   ],
   "seen": [
@@ -142,6 +142,10 @@
     {
       "id": "theblackswan|nassimnicholastaleb",
       "date": "2026-12-03"
+    },
+    {
+      "id": "turntheshiparound|ldavidmarquet",
+      "date": "2026-12-04"
     }
   ]
 }
