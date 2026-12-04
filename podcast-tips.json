@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-03T02:36:12.405338+00:00",
+  "updated": "2026-12-04T04:30:23.839460+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "The spite acquisition that launched Warren Buffett (encore)",
+      "description": "Legendary investor Warren Buffett died Tuesday at the age of 96. Buffett led his company, Berkshire Hathaway, for six decades. We did a two-part series on his life and career last year, and are re-airing the first part of that series today. Buffett retired from his company on Dec",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060852/the-spite-acquisition-that-launched-warren-buffett-encore",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20The%20spite%20acquisition%20that%20launched%20Warren%20Buffett%20%28encore%29",
+      "published": "2026-12-02T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|the spite acquisition that launched warren buffett (encore)",
+      "date": "2026-12-04"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
@@ -44,17 +55,6 @@
       "published": "2026-11-27T11:00:00+00:00",
       "episode_id": "Hard Fork|how a.i. is transforming mathematics",
       "date": "2026-11-28"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Is Jensen Huang too big to fail?",
-      "description": "A couple of weeks ago, Jensen Huang resigned as CEO of Nvidia due to a flurry of scandals. Now, Huang is back at the helm. So… what happened? Today on the show, what you need to know about the drama. Fact checking by Sierra Juarez . Your Next Listen – An inflation scare, workers ",
-      "url": "https://www.npr.org/2026/11/24/nx-s1-6051562/is-nvidias-jensen-huang-too-big-to-fail",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Is%20Jensen%20Huang%20too%20big%20to%20fail%3F",
-      "published": "2026-11-24T08:00:07+00:00",
-      "episode_id": "The Indicator from Planet Money|is jensen huang too big to fail?",
-      "date": "2026-11-27"
     }
   ],
   "seen": [
@@ -169,6 +169,10 @@
     {
       "id": "The Indicator from Planet Money|data center backlash, gta vi, and an econ teacher from jersey",
       "date": "2026-12-03"
+    },
+    {
+      "id": "The Indicator from Planet Money|the spite acquisition that launched warren buffett (encore)",
+      "date": "2026-12-04"
     }
   ]
 }
