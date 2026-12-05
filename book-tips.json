@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-04T06:09:53.024781+00:00",
+  "updated": "2026-12-05T14:33:11.477716+00:00",
   "tips": [
+    {
+      "id": "good-strategy-bad-strategy",
+      "title": "Good Strategy Bad Strategy",
+      "author": "Richard Rumelt",
+      "year": 2011,
+      "topic": "Strategie",
+      "description": "Laat zien hoe een scherpe diagnose, richtinggevende keuze en samenhangende acties een echte strategie vormen.",
+      "relevance": "Bruikbaar voor MT- en Board-besluitvorming.",
+      "url": "https://openlibrary.org/search?q=Good%20Strategy%20Bad%20Strategy%20Richard%20Rumelt",
+      "date": "2026-12-05",
+      "book_id": "goodstrategybadstrategy|richardrumelt"
+    },
     {
       "id": "turn-the-ship-around",
       "title": "Turn the Ship Around!",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=Deep%20Work%20Cal%20Newport",
       "date": "2026-11-29",
       "book_id": "deepwork|calnewport"
-    },
-    {
-      "id": "playing-to-win",
-      "title": "Playing to Win",
-      "author": "A.G. Lafley en Roger L. Martin",
-      "year": 2013,
-      "topic": "Strategie",
-      "description": "Biedt een praktisch raamwerk voor waar een organisatie speelt en hoe zij daar wil winnen.",
-      "relevance": "Helpt bij strategische prioritering.",
-      "url": "https://openlibrary.org/search?q=Playing%20to%20Win%20A.G.%20Lafley%20en%20Roger%20L.%20Martin",
-      "date": "2026-11-28",
-      "book_id": "playingtowin|aglafleyenrogerlmartin"
     }
   ],
   "seen": [
@@ -146,6 +146,10 @@
     {
       "id": "turntheshiparound|ldavidmarquet",
       "date": "2026-12-04"
+    },
+    {
+      "id": "goodstrategybadstrategy|richardrumelt",
+      "date": "2026-12-05"
     }
   ]
 }
