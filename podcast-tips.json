@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-04T05:07:08.228447+00:00",
+  "updated": "2026-12-05T12:12:14.383795+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Canada wants the old America back",
+      "description": "The U.S. and Canada’s economies used to be locked arm-in-arm. Now, the relationship is on the rocks. Is America the “unreliable boyfriend” to Canada’s “girl next door?” Chrystia Freeland thinks so. But as the country’s former Deputy Prime Minister, she also argues that the partne",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6058254/canada-wants-the-old-america-back",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Canada%20wants%20the%20old%20America%20back",
+      "published": "2026-12-03T08:00:01+00:00",
+      "episode_id": "The Indicator from Planet Money|canada wants the old america back",
+      "date": "2026-12-05"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "The spite acquisition that launched Warren Buffett (encore)",
@@ -44,17 +55,6 @@
       "published": "2026-11-27T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|how a record el niño is hitting your wallet",
       "date": "2026-11-29"
-    },
-    {
-      "podcast": "Hard Fork",
-      "title": "How A.I. Is Transforming Mathematics",
-      "description": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing. An interview with the mathematician Terence Tao, a Fields Medal winner",
-      "url": "https://www.nytimes.com/column/hard-fork",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%20How%20A.I.%20Is%20Transforming%20Mathematics",
-      "published": "2026-11-27T11:00:00+00:00",
-      "episode_id": "Hard Fork|how a.i. is transforming mathematics",
-      "date": "2026-11-28"
     }
   ],
   "seen": [
@@ -173,6 +173,10 @@
     {
       "id": "The Indicator from Planet Money|the spite acquisition that launched warren buffett (encore)",
       "date": "2026-12-04"
+    },
+    {
+      "id": "The Indicator from Planet Money|canada wants the old america back",
+      "date": "2026-12-05"
     }
   ]
 }
