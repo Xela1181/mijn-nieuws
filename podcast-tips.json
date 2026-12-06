@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-05T12:12:14.383795+00:00",
+  "updated": "2026-12-06T12:09:43.820884+00:00",
   "tips": [
+    {
+      "podcast": "Hard Fork",
+      "title": "Can A.I. Help You Get a Second Date?",
+      "description": "Kashmir Hill spent the past few months talking to a man using A.I. in novel ways to help him find love — we sat down with her to find out how it’s working out for him. Then we’re joined by Erin Griffith and Cory Weinberg to break down the week’s tech news: Jensen Huang goes to Wa",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%20Can%20A.I.%20Help%20You%20Get%20a%20Second%20Date%3F",
+      "published": "2026-12-04T11:06:54+00:00",
+      "episode_id": "Hard Fork|can a.i. help you get a second date?",
+      "date": "2026-12-06"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Canada wants the old America back",
@@ -44,17 +55,6 @@
       "published": "2026-11-30T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|the killing of an invasive deer",
       "date": "2026-12-01"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "How a record El Niño is hitting your wallet",
-      "description": "Today we're bringing you an episode from our friends at Short Wave on the economic toll this year's El Niño could have. Peru's anchovy industry, the largest single-species fishery in the world, is being rocked by the ongoing El Niño . It's not the first time the fishery has been ",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6048521/how-a-record-el-nino-is-hitting-your-wallet",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20How%20a%20record%20El%20Ni%C3%B1o%20is%20hitting%20your%20wallet",
-      "published": "2026-11-27T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|how a record el niño is hitting your wallet",
-      "date": "2026-11-29"
     }
   ],
   "seen": [
@@ -177,6 +177,10 @@
     {
       "id": "The Indicator from Planet Money|canada wants the old america back",
       "date": "2026-12-05"
+    },
+    {
+      "id": "Hard Fork|can a.i. help you get a second date?",
+      "date": "2026-12-06"
     }
   ]
 }
