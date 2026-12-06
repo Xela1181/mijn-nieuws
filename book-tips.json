@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-05T14:33:11.477716+00:00",
+  "updated": "2026-12-06T14:33:38.323528+00:00",
   "tips": [
+    {
+      "id": "human-machine",
+      "title": "Human + Machine",
+      "author": "Paul R. Daugherty en H. James Wilson",
+      "year": 2018,
+      "topic": "AI",
+      "description": "Beschrijft hoe medewerkers en intelligente systemen elkaar kunnen versterken in dagelijkse processen.",
+      "relevance": "Biedt inspiratie voor de inrichting van AI-ondersteunde Finance-workflows.",
+      "url": "https://openlibrary.org/search?q=Human%20%2B%20Machine%20Paul%20R.%20Daugherty%20en%20H.%20James%20Wilson",
+      "date": "2026-12-06",
+      "book_id": "humanmachine|paulrdaughertyenhjameswilson"
+    },
     {
       "id": "good-strategy-bad-strategy",
       "title": "Good Strategy Bad Strategy",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=Financial%20Intelligence%20Karen%20Berman%20en%20Joe%20Knight",
       "date": "2026-11-30",
       "book_id": "financialintelligence|karenbermanenjoeknight"
-    },
-    {
-      "id": "deep-work",
-      "title": "Deep Work",
-      "author": "Cal Newport",
-      "year": 2016,
-      "topic": "Productiviteit",
-      "description": "Bespreekt hoe ononderbroken concentratie helpt bij complex kenniswerk.",
-      "relevance": "Relevant voor analyses en strategische Finance-projecten.",
-      "url": "https://openlibrary.org/search?q=Deep%20Work%20Cal%20Newport",
-      "date": "2026-11-29",
-      "book_id": "deepwork|calnewport"
     }
   ],
   "seen": [
@@ -150,6 +150,10 @@
     {
       "id": "goodstrategybadstrategy|richardrumelt",
       "date": "2026-12-05"
+    },
+    {
+      "id": "humanmachine|paulrdaughertyenhjameswilson",
+      "date": "2026-12-06"
     }
   ]
 }
