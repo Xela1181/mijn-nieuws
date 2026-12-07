@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-06T14:33:38.323528+00:00",
+  "updated": "2026-12-07T17:19:35.430430+00:00",
   "tips": [
+    {
+      "id": "the-culture-map",
+      "title": "The Culture Map",
+      "author": "Erin Meyer",
+      "year": 2014,
+      "topic": "Leiderschap",
+      "description": "Verklaart verschillen in communicatie, feedback en besluitvorming tussen culturen.",
+      "relevance": "Direct toepasbaar bij samenwerking tussen internationale entiteiten.",
+      "url": "https://openlibrary.org/search?q=The%20Culture%20Map%20Erin%20Meyer",
+      "date": "2026-12-07",
+      "book_id": "theculturemap|erinmeyer"
+    },
     {
       "id": "human-machine",
       "title": "Human + Machine",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=The%20Psychology%20of%20Money%20Morgan%20Housel",
       "date": "2026-12-01",
       "book_id": "thepsychologyofmoney|morganhousel"
-    },
-    {
-      "id": "financial-intelligence",
-      "title": "Financial Intelligence",
-      "author": "Karen Berman en Joe Knight",
-      "year": 2006,
-      "topic": "Finance",
-      "description": "Maakt financiële verslaggeving, ratio's en de economische betekenis van cijfers toegankelijk.",
-      "relevance": "Interessant als communicatiemiddel richting niet-financiële managers.",
-      "url": "https://openlibrary.org/search?q=Financial%20Intelligence%20Karen%20Berman%20en%20Joe%20Knight",
-      "date": "2026-11-30",
-      "book_id": "financialintelligence|karenbermanenjoeknight"
     }
   ],
   "seen": [
@@ -154,6 +154,10 @@
     {
       "id": "humanmachine|paulrdaughertyenhjameswilson",
       "date": "2026-12-06"
+    },
+    {
+      "id": "theculturemap|erinmeyer",
+      "date": "2026-12-07"
     }
   ]
 }
