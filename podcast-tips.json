@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-06T12:09:43.820884+00:00",
+  "updated": "2026-12-07T13:45:49.335303+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "What the CVS breakup tells us about the state of healthcare",
+      "description": "CVS spent billions turning itself into a healthcare empire. They didn’t just want pharmacies, they wanted every piece of the puzzle: insurance, clinics, everything. It should make their whole enterprise more profitable, no? Apparently not. Today on the show, will CVS breaking up ",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6063632/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20What%20the%20CVS%20breakup%20tells%20us%20about%20the%20state%20of%20healthcare",
+      "published": "2026-12-07T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|what the cvs breakup tells us about the state of healthcare",
+      "date": "2026-12-07"
+    },
     {
       "podcast": "Hard Fork",
       "title": "Can A.I. Help You Get a Second Date?",
@@ -181,6 +192,10 @@
     {
       "id": "Hard Fork|can a.i. help you get a second date?",
       "date": "2026-12-06"
+    },
+    {
+      "id": "The Indicator from Planet Money|what the cvs breakup tells us about the state of healthcare",
+      "date": "2026-12-07"
     }
   ]
 }
