@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-07T17:19:35.430430+00:00",
+  "updated": "2026-12-08T16:56:42.513071+00:00",
   "tips": [
+    {
+      "id": "superforecasting",
+      "title": "Superforecasting",
+      "author": "Philip E. Tetlock en Dan Gardner",
+      "year": 2015,
+      "topic": "Finance",
+      "description": "Onderzoekt welke gewoonten mensen helpen om nauwkeuriger voorspellingen te maken.",
+      "relevance": "Direct relevant voor rolling forecasts en forecast accuracy.",
+      "url": "https://openlibrary.org/search?q=Superforecasting%20Philip%20E.%20Tetlock%20en%20Dan%20Gardner",
+      "date": "2026-12-08",
+      "book_id": "superforecasting|philipetetlockendangardner"
+    },
     {
       "id": "the-culture-map",
       "title": "The Culture Map",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=The%20Black%20Swan%20Nassim%20Nicholas%20Taleb",
       "date": "2026-12-03",
       "book_id": "theblackswan|nassimnicholastaleb"
-    },
-    {
-      "id": "the-psychology-of-money",
-      "title": "The Psychology of Money",
-      "author": "Morgan Housel",
-      "year": 2020,
-      "topic": "Beleggen",
-      "description": "Laat zien hoe gedrag, verwachtingen en risico-inschatting financiële uitkomsten bepalen.",
-      "relevance": "Relevant voor langetermijnbeleggen en financiële keuzes.",
-      "url": "https://openlibrary.org/search?q=The%20Psychology%20of%20Money%20Morgan%20Housel",
-      "date": "2026-12-01",
-      "book_id": "thepsychologyofmoney|morganhousel"
     }
   ],
   "seen": [
@@ -158,6 +158,10 @@
     {
       "id": "theculturemap|erinmeyer",
       "date": "2026-12-07"
+    },
+    {
+      "id": "superforecasting|philipetetlockendangardner",
+      "date": "2026-12-08"
     }
   ]
 }
