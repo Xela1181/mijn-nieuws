@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-08T14:38:34.010934+00:00",
+  "updated": "2026-12-09T16:58:03.405211+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Would you let an AI agent read your emails to save $54?",
+      "description": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss. Your Next Listen – Why Meta is giving you Muse for free –Over 2,000 episodes in our archive on the NPR App Connect with The Indicator from Planet Money – The Indicator newslet",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069926/would-you-let-an-ai-agent-read-your-emails-to-save-54",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Would%20you%20let%20an%20AI%20agent%20read%20your%20emails%20to%20save%20%2454%3F",
+      "published": "2026-12-09T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|would you let an ai agent read your emails to save $54?",
+      "date": "2026-12-09"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Will Anthropic and OpenAI be able to build a moat?",
@@ -200,6 +211,10 @@
     {
       "id": "The Indicator from Planet Money|will anthropic and openai be able to build a moat?",
       "date": "2026-12-08"
+    },
+    {
+      "id": "The Indicator from Planet Money|would you let an ai agent read your emails to save $54?",
+      "date": "2026-12-09"
     }
   ]
 }
