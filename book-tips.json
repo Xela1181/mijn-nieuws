@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-08T16:56:42.513071+00:00",
+  "updated": "2026-12-09T19:09:50.366358+00:00",
   "tips": [
+    {
+      "id": "the-checklist-manifesto",
+      "title": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "year": 2009,
+      "topic": "Governance",
+      "description": "Toont hoe eenvoudige checklists fouten verminderen in complexe omgevingen.",
+      "relevance": "Direct toepasbaar op maandafsluiting en interne controles.",
+      "url": "https://openlibrary.org/search?q=The%20Checklist%20Manifesto%20Atul%20Gawande",
+      "date": "2026-12-09",
+      "book_id": "thechecklistmanifesto|atulgawande"
+    },
     {
       "id": "superforecasting",
       "title": "Superforecasting",
@@ -162,6 +174,10 @@
     {
       "id": "superforecasting|philipetetlockendangardner",
       "date": "2026-12-08"
+    },
+    {
+      "id": "thechecklistmanifesto|atulgawande",
+      "date": "2026-12-09"
     }
   ]
 }
