@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:28:53.334601+00:00",
+  "updated": "2026-12-10T20:17:09.528807+00:00",
   "articles": [
     {
       "category": "ITQ Nieuws",
@@ -43,5 +43,7 @@
       "date_unknown": true
     }
   ],
-  "errors": []
+  "errors": [
+    "HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
