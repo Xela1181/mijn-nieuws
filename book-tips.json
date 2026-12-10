@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-09T19:09:50.366358+00:00",
+  "updated": "2026-12-10T21:04:10.113681+00:00",
   "tips": [
+    {
+      "id": "working-backwards",
+      "title": "Working Backwards",
+      "author": "Colin Bryar en Bill Carr",
+      "year": 2021,
+      "topic": "Strategie",
+      "description": "Beschrijft management- en innovatieprincipes uit de praktijk van Amazon.",
+      "relevance": "Bruikbaar voor klantgerichte procesverbetering.",
+      "url": "https://openlibrary.org/search?q=Working%20Backwards%20Colin%20Bryar%20en%20Bill%20Carr",
+      "date": "2026-12-10",
+      "book_id": "workingbackwards|colinbryarenbillcarr"
+    },
     {
       "id": "the-checklist-manifesto",
       "title": "The Checklist Manifesto",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Turn%20the%20Ship%20Around!%20L.%20David%20Marquet",
       "date": "2026-12-04",
       "book_id": "turntheshiparound|ldavidmarquet"
-    },
-    {
-      "id": "the-black-swan",
-      "title": "The Black Swan",
-      "author": "Nassim Nicholas Taleb",
-      "year": 2007,
-      "topic": "Risico",
-      "description": "Onderzoekt de impact van zeldzame gebeurtenissen en de beperkingen van voorspellingen.",
-      "relevance": "Relevant voor stresstests en risicomanagement.",
-      "url": "https://openlibrary.org/search?q=The%20Black%20Swan%20Nassim%20Nicholas%20Taleb",
-      "date": "2026-12-03",
-      "book_id": "theblackswan|nassimnicholastaleb"
     }
   ],
   "seen": [
@@ -178,6 +178,10 @@
     {
       "id": "thechecklistmanifesto|atulgawande",
       "date": "2026-12-09"
+    },
+    {
+      "id": "workingbackwards|colinbryarenbillcarr",
+      "date": "2026-12-10"
     }
   ]
 }
