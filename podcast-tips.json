@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-09T16:58:03.405211+00:00",
+  "updated": "2026-12-10T18:30:42.952137+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "How GTA VI could fix the gender gap",
+      "description": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime simulator actually inspire men to do more household chores? One economist hopes so.",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070960/how-gta-vi-could-fix-the-gender-gap",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20How%20GTA%20VI%20could%20fix%20the%20gender%20gap",
+      "published": "2026-12-10T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|how gta vi could fix the gender gap",
+      "date": "2026-12-10"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Would you let an AI agent read your emails to save $54?",
@@ -66,17 +77,6 @@
       "published": "2026-12-02T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|the spite acquisition that launched warren buffett (encore)",
       "date": "2026-12-04"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
-      "description": "It’s time for another Indicator Quiz! On today’s quiz, we’re testing an econ teacher who moonlights as a DJ. Interested in being a contestant on our next Indicator Quiz? Email us your name and phone number to indicator@npr.org and put \"Indicator Quiz\" in the subject. Fact checkin",
-      "url": "https://www.npr.org/2026/12/01/nx-s1-6059392/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Data%20center%20backlash%2C%20GTA%20VI%2C%20and%20an%20econ%20teacher%20from%20Jersey",
-      "published": "2026-12-01T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|data center backlash, gta vi, and an econ teacher from jersey",
-      "date": "2026-12-03"
     }
   ],
   "seen": [
@@ -215,6 +215,10 @@
     {
       "id": "The Indicator from Planet Money|would you let an ai agent read your emails to save $54?",
       "date": "2026-12-09"
+    },
+    {
+      "id": "The Indicator from Planet Money|how gta vi could fix the gender gap",
+      "date": "2026-12-10"
     }
   ]
 }
