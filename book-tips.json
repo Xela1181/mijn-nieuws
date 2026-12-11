@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-10T21:04:10.113681+00:00",
+  "updated": "2026-12-11T22:10:44.626567+00:00",
   "tips": [
+    {
+      "id": "the-age-of-ai",
+      "title": "The Age of AI",
+      "author": "Henry Kissinger, Eric Schmidt en Daniel Huttenlocher",
+      "year": 2021,
+      "topic": "AI",
+      "description": "Bespreekt de gevolgen van AI voor kennis, bestuur, veiligheid en menselijke besluitvorming.",
+      "relevance": "Sterk voor het strategische en maatschappelijke AI-perspectief.",
+      "url": "https://openlibrary.org/search?q=The%20Age%20of%20AI%20Henry%20Kissinger%2C%20Eric%20Schmidt%20en%20Daniel%20Huttenlocher",
+      "date": "2026-12-11",
+      "book_id": "theageofai|henrykissingerericschmidtendanielhuttenlocher"
+    },
     {
       "id": "working-backwards",
       "title": "Working Backwards",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Good%20Strategy%20Bad%20Strategy%20Richard%20Rumelt",
       "date": "2026-12-05",
       "book_id": "goodstrategybadstrategy|richardrumelt"
-    },
-    {
-      "id": "turn-the-ship-around",
-      "title": "Turn the Ship Around!",
-      "author": "L. David Marquet",
-      "year": 2012,
-      "topic": "Leiderschap",
-      "description": "Laat zien hoe verantwoordelijkheid en besluitvorming lager in een organisatie kunnen worden gelegd.",
-      "relevance": "Interessant voor eigenaarschap en teamontwikkeling.",
-      "url": "https://openlibrary.org/search?q=Turn%20the%20Ship%20Around!%20L.%20David%20Marquet",
-      "date": "2026-12-04",
-      "book_id": "turntheshiparound|ldavidmarquet"
     }
   ],
   "seen": [
@@ -182,6 +182,10 @@
     {
       "id": "workingbackwards|colinbryarenbillcarr",
       "date": "2026-12-10"
+    },
+    {
+      "id": "theageofai|henrykissingerericschmidtendanielhuttenlocher",
+      "date": "2026-12-11"
     }
   ]
 }
