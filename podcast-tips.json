@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-10T18:30:42.952137+00:00",
+  "updated": "2026-12-11T19:47:50.605560+00:00",
   "tips": [
+    {
+      "podcast": "Hard Fork",
+      "title": "The Chips at the Center of Everything",
+      "description": "What is a chip? Why are they so hard to make? And why did Jensen Huang want so badly to sell Nvidia’s chips to China? This week, we sit down with the Times reporters Tripp Mickle and Erin Griffith and The New Yorker’s Gideon Lewis-Kraus to talk about the latest in the Huang and N",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%20The%20Chips%20at%20the%20Center%20of%20Everything",
+      "published": "2026-12-11T11:00:00+00:00",
+      "episode_id": "Hard Fork|the chips at the center of everything",
+      "date": "2026-12-11"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "How GTA VI could fix the gender gap",
@@ -66,17 +77,6 @@
       "published": "2026-12-03T08:00:01+00:00",
       "episode_id": "The Indicator from Planet Money|canada wants the old america back",
       "date": "2026-12-05"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "The spite acquisition that launched Warren Buffett (encore)",
-      "description": "Legendary investor Warren Buffett died Tuesday at the age of 96. Buffett led his company, Berkshire Hathaway, for six decades. We did a two-part series on his life and career last year, and are re-airing the first part of that series today. Buffett retired from his company on Dec",
-      "url": "https://www.npr.org/2026/12/02/nx-s1-6060852/the-spite-acquisition-that-launched-warren-buffett-encore",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20The%20spite%20acquisition%20that%20launched%20Warren%20Buffett%20%28encore%29",
-      "published": "2026-12-02T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|the spite acquisition that launched warren buffett (encore)",
-      "date": "2026-12-04"
     }
   ],
   "seen": [
@@ -219,6 +219,10 @@
     {
       "id": "The Indicator from Planet Money|how gta vi could fix the gender gap",
       "date": "2026-12-10"
+    },
+    {
+      "id": "Hard Fork|the chips at the center of everything",
+      "date": "2026-12-11"
     }
   ]
 }
