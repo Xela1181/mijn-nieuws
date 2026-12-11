@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-10T20:17:09.528807+00:00",
+  "updated": "2026-12-11T21:29:16.175429+00:00",
   "articles": [
+    {
+      "category": "ITQ Nieuws",
+      "source": "Google Nieuws",
+      "title": "From hackathon to AI Race Engineer | ITQ at Dell Technologies Forum 2026 - itq.eu",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVUNEc2ZxNFhMQXdyX1c5b1VqRzhWM196WkZKY1g5WVFzZm1SU05mSXlzX1dVT1NrUExDZ010WS1aa2dWRElxQlpIUTAwU3hHVFRJaHN6YjhYSjE2MXVGWGxXLXo2ZXlGNWtya1A1eFpybHA1MGtNVGctQzR1c3Z5NF9ILVVKdkc0SHFpcG04NTYtazZBMkJJ?oc=5",
+      "summary": "From hackathon to AI Race Engineer | ITQ at Dell Technologies Forum 2026 itq.eu",
+      "published": "2026-12-09T08:00:00+00:00"
+    },
     {
       "category": "ITQ Nieuws",
       "source": "Google Nieuws",
@@ -43,7 +51,5 @@
       "date_unknown": true
     }
   ],
-  "errors": [
-    "HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
