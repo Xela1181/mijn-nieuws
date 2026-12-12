@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-11T19:47:50.605560+00:00",
+  "updated": "2026-12-12T18:29:46.324758+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
+      "description": "This week’s indicators: Why a permitting bill could lower energy costs, Australia’s social media ban for kids, and GameStop’s bizarre $100 million eBay auction. Fact checking by Leyla Doss. Your Next Listen – GameStop rejected, a troubling loan trend, and no to pre-IPO AI shares ",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6072957/less-red-tape-for-the-grid-no-more-tiktok-for-the-kids-and-a-crazy-ebay-bid",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Less%20red%20tape%20for%20the%20grid%2C%20no%20more%20TikTok%20for%20the%20kids%2C%20and%20a%20crazy%20eBay%20bid",
+      "published": "2026-12-11T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|less red tape for the grid, no more tiktok for the kids, and a crazy ebay bid",
+      "date": "2026-12-12"
+    },
     {
       "podcast": "Hard Fork",
       "title": "The Chips at the Center of Everything",
@@ -66,17 +77,6 @@
       "published": "2026-12-04T11:06:54+00:00",
       "episode_id": "Hard Fork|can a.i. help you get a second date?",
       "date": "2026-12-06"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Canada wants the old America back",
-      "description": "The U.S. and Canada’s economies used to be locked arm-in-arm. Now, the relationship is on the rocks. Is America the “unreliable boyfriend” to Canada’s “girl next door?” Chrystia Freeland thinks so. But as the country’s former Deputy Prime Minister, she also argues that the partne",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6058254/canada-wants-the-old-america-back",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Canada%20wants%20the%20old%20America%20back",
-      "published": "2026-12-03T08:00:01+00:00",
-      "episode_id": "The Indicator from Planet Money|canada wants the old america back",
-      "date": "2026-12-05"
     }
   ],
   "seen": [
@@ -223,6 +223,10 @@
     {
       "id": "Hard Fork|the chips at the center of everything",
       "date": "2026-12-11"
+    },
+    {
+      "id": "The Indicator from Planet Money|less red tape for the grid, no more tiktok for the kids, and a crazy ebay bid",
+      "date": "2026-12-12"
     }
   ]
 }
