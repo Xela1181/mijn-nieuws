@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-11T22:10:44.626567+00:00",
+  "updated": "2026-12-12T20:54:37.488898+00:00",
   "tips": [
+    {
+      "id": "the-five-dysfunctions-of-a-team",
+      "title": "The Five Dysfunctions of a Team",
+      "author": "Patrick Lencioni",
+      "year": 2002,
+      "topic": "Leiderschap",
+      "description": "Beschrijft hoe vertrouwen, conflict, betrokkenheid en aanspreekbaarheid teamresultaten beïnvloeden.",
+      "relevance": "Bruikbaar voor samenwerking in Finance en met lokale teams.",
+      "url": "https://openlibrary.org/search?q=The%20Five%20Dysfunctions%20of%20a%20Team%20Patrick%20Lencioni",
+      "date": "2026-12-12",
+      "book_id": "thefivedysfunctionsofateam|patricklencioni"
+    },
     {
       "id": "the-age-of-ai",
       "title": "The Age of AI",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Human%20%2B%20Machine%20Paul%20R.%20Daugherty%20en%20H.%20James%20Wilson",
       "date": "2026-12-06",
       "book_id": "humanmachine|paulrdaughertyenhjameswilson"
-    },
-    {
-      "id": "good-strategy-bad-strategy",
-      "title": "Good Strategy Bad Strategy",
-      "author": "Richard Rumelt",
-      "year": 2011,
-      "topic": "Strategie",
-      "description": "Laat zien hoe een scherpe diagnose, richtinggevende keuze en samenhangende acties een echte strategie vormen.",
-      "relevance": "Bruikbaar voor MT- en Board-besluitvorming.",
-      "url": "https://openlibrary.org/search?q=Good%20Strategy%20Bad%20Strategy%20Richard%20Rumelt",
-      "date": "2026-12-05",
-      "book_id": "goodstrategybadstrategy|richardrumelt"
     }
   ],
   "seen": [
@@ -186,6 +186,10 @@
     {
       "id": "theageofai|henrykissingerericschmidtendanielhuttenlocher",
       "date": "2026-12-11"
+    },
+    {
+      "id": "thefivedysfunctionsofateam|patricklencioni",
+      "date": "2026-12-12"
     }
   ]
 }
