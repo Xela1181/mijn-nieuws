@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-12T20:54:37.488898+00:00",
+  "updated": "2026-12-13T20:06:45.443809+00:00",
   "tips": [
+    {
+      "id": "artificial-intelligence-a-guide-for-thinking-humans",
+      "title": "Artificial Intelligence: A Guide for Thinking Humans",
+      "author": "Melanie Mitchell",
+      "year": 2019,
+      "topic": "AI",
+      "description": "Legt uit wat moderne AI goed kan, waar zij tekortschiet en waarom menselijke intelligentie lastig na te bootsen is.",
+      "relevance": "Biedt een nuchtere basis bij AI-investeringen.",
+      "url": "https://openlibrary.org/search?q=Artificial%20Intelligence%3A%20A%20Guide%20for%20Thinking%20Humans%20Melanie%20Mitchell",
+      "date": "2026-12-13",
+      "book_id": "artificialintelligenceaguideforthinkinghumans|melaniemitchell"
+    },
     {
       "id": "the-five-dysfunctions-of-a-team",
       "title": "The Five Dysfunctions of a Team",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=The%20Culture%20Map%20Erin%20Meyer",
       "date": "2026-12-07",
       "book_id": "theculturemap|erinmeyer"
-    },
-    {
-      "id": "human-machine",
-      "title": "Human + Machine",
-      "author": "Paul R. Daugherty en H. James Wilson",
-      "year": 2018,
-      "topic": "AI",
-      "description": "Beschrijft hoe medewerkers en intelligente systemen elkaar kunnen versterken in dagelijkse processen.",
-      "relevance": "Biedt inspiratie voor de inrichting van AI-ondersteunde Finance-workflows.",
-      "url": "https://openlibrary.org/search?q=Human%20%2B%20Machine%20Paul%20R.%20Daugherty%20en%20H.%20James%20Wilson",
-      "date": "2026-12-06",
-      "book_id": "humanmachine|paulrdaughertyenhjameswilson"
     }
   ],
   "seen": [
@@ -190,6 +190,10 @@
     {
       "id": "thefivedysfunctionsofateam|patricklencioni",
       "date": "2026-12-12"
+    },
+    {
+      "id": "artificialintelligenceaguideforthinkinghumans|melaniemitchell",
+      "date": "2026-12-13"
     }
   ]
 }
