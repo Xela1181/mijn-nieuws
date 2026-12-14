@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-13T17:58:06.738597+00:00",
+  "updated": "2026-12-14T19:35:06.871043+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Does it cost more to be buried next to grandma?",
+      "description": "You’ve sent in your questions about the economy, and now we have answers. Today on the show, how does pricing work in cemeteries? What’s the difference between direct indexing and how big hedges cut their tax bill? And what’s up with Florida’s higher education getting more compet",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6075930/does-it-cost-more-to-be-buried-next-to-grandma",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Does%20it%20cost%20more%20to%20be%20buried%20next%20to%20grandma%3F",
+      "published": "2026-12-14T08:00:04+00:00",
+      "episode_id": "The Indicator from Planet Money|does it cost more to be buried next to grandma?",
+      "date": "2026-12-14"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
@@ -55,17 +66,6 @@
       "published": "2026-12-08T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|will anthropic and openai be able to build a moat?",
       "date": "2026-12-08"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "What the CVS breakup tells us about the state of healthcare",
-      "description": "CVS spent billions turning itself into a healthcare empire. They didn’t just want pharmacies, they wanted every piece of the puzzle: insurance, clinics, everything. It should make their whole enterprise more profitable, no? Apparently not. Today on the show, will CVS breaking up ",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6063632/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20What%20the%20CVS%20breakup%20tells%20us%20about%20the%20state%20of%20healthcare",
-      "published": "2026-12-07T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|what the cvs breakup tells us about the state of healthcare",
-      "date": "2026-12-07"
     }
   ],
   "seen": [
@@ -216,6 +216,10 @@
     {
       "id": "The Indicator from Planet Money|less red tape for the grid, no more tiktok for the kids, and a crazy ebay bid",
       "date": "2026-12-12"
+    },
+    {
+      "id": "The Indicator from Planet Money|does it cost more to be buried next to grandma?",
+      "date": "2026-12-14"
     }
   ]
 }
