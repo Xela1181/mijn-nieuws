@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-13T20:06:45.443809+00:00",
+  "updated": "2026-12-14T22:59:57.607916+00:00",
   "tips": [
+    {
+      "id": "getting-things-done",
+      "title": "Getting Things Done",
+      "author": "David Allen",
+      "year": 2001,
+      "topic": "Productiviteit",
+      "description": "Een systeem voor het vastleggen, ordenen en opvolgen van acties en verplichtingen.",
+      "relevance": "Toepasbaar op Planner, teamtaken en governance-cycli.",
+      "url": "https://openlibrary.org/search?q=Getting%20Things%20Done%20David%20Allen",
+      "date": "2026-12-14",
+      "book_id": "gettingthingsdone|davidallen"
+    },
     {
       "id": "artificial-intelligence-a-guide-for-thinking-humans",
       "title": "Artificial Intelligence: A Guide for Thinking Humans",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Superforecasting%20Philip%20E.%20Tetlock%20en%20Dan%20Gardner",
       "date": "2026-12-08",
       "book_id": "superforecasting|philipetetlockendangardner"
-    },
-    {
-      "id": "the-culture-map",
-      "title": "The Culture Map",
-      "author": "Erin Meyer",
-      "year": 2014,
-      "topic": "Leiderschap",
-      "description": "Verklaart verschillen in communicatie, feedback en besluitvorming tussen culturen.",
-      "relevance": "Direct toepasbaar bij samenwerking tussen internationale entiteiten.",
-      "url": "https://openlibrary.org/search?q=The%20Culture%20Map%20Erin%20Meyer",
-      "date": "2026-12-07",
-      "book_id": "theculturemap|erinmeyer"
     }
   ],
   "seen": [
@@ -194,6 +194,10 @@
     {
       "id": "artificialintelligenceaguideforthinkinghumans|melaniemitchell",
       "date": "2026-12-13"
+    },
+    {
+      "id": "gettingthingsdone|davidallen",
+      "date": "2026-12-14"
     }
   ]
 }
