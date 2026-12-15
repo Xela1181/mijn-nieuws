@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-14T19:35:06.871043+00:00",
+  "updated": "2026-12-15T23:24:18.583823+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Just how strong is Russia’s economy?",
+      "description": "Nearly five years after its full-scale invasion of Ukraine, Russia appears undeterred. The Russian bear seems undiminished on the world stage and continues to punch above its economic weight. How does it do that? Fact checking by Sierra Juarez . Your Next Listen – Why hasn’t the ",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078553/just-how-strong-is-russias-economy",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Just%20how%20strong%20is%20Russia%E2%80%99s%20economy%3F",
+      "published": "2026-12-15T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|just how strong is russia’s economy?",
+      "date": "2026-12-16"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Does it cost more to be buried next to grandma?",
@@ -44,28 +55,6 @@
       "published": "2026-12-10T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|how gta vi could fix the gender gap",
       "date": "2026-12-10"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Would you let an AI agent read your emails to save $54?",
-      "description": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss. Your Next Listen – Why Meta is giving you Muse for free –Over 2,000 episodes in our archive on the NPR App Connect with The Indicator from Planet Money – The Indicator newslet",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6069926/would-you-let-an-ai-agent-read-your-emails-to-save-54",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Would%20you%20let%20an%20AI%20agent%20read%20your%20emails%20to%20save%20%2454%3F",
-      "published": "2026-12-09T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|would you let an ai agent read your emails to save $54?",
-      "date": "2026-12-09"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Will Anthropic and OpenAI be able to build a moat?",
-      "description": "AI companies are racing to become the default option for all your artificial intelligence needs. But the road to a long-term competitive advantage might be harder than you think. Morgan Housel, author of The Psychology of Money , talks about what makes a business last. Fact check",
-      "url": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Will%20Anthropic%20and%20OpenAI%20be%20able%20to%20build%20a%20moat%3F",
-      "published": "2026-12-08T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|will anthropic and openai be able to build a moat?",
-      "date": "2026-12-08"
     }
   ],
   "seen": [
@@ -220,6 +209,10 @@
     {
       "id": "The Indicator from Planet Money|does it cost more to be buried next to grandma?",
       "date": "2026-12-14"
+    },
+    {
+      "id": "The Indicator from Planet Money|just how strong is russia’s economy?",
+      "date": "2026-12-16"
     }
   ]
 }
