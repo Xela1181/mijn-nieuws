@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-14T22:59:57.607916+00:00",
+  "updated": "2026-12-16T01:24:06.947327+00:00",
   "tips": [
+    {
+      "id": "the-outsiders",
+      "title": "The Outsiders",
+      "author": "William N. Thorndike",
+      "year": 2012,
+      "topic": "Finance",
+      "description": "Analyseert CEO's die uitzonderlijke waarde creëerden via kapitaalallocatie en discipline.",
+      "relevance": "Relevant voor CFO-perspectief en kapitaalbeslissingen.",
+      "url": "https://openlibrary.org/search?q=The%20Outsiders%20William%20N.%20Thorndike",
+      "date": "2026-12-16",
+      "book_id": "theoutsiders|williamnthorndike"
+    },
     {
       "id": "getting-things-done",
       "title": "Getting Things Done",
@@ -60,30 +72,6 @@
       "url": "https://openlibrary.org/search?q=Working%20Backwards%20Colin%20Bryar%20en%20Bill%20Carr",
       "date": "2026-12-10",
       "book_id": "workingbackwards|colinbryarenbillcarr"
-    },
-    {
-      "id": "the-checklist-manifesto",
-      "title": "The Checklist Manifesto",
-      "author": "Atul Gawande",
-      "year": 2009,
-      "topic": "Governance",
-      "description": "Toont hoe eenvoudige checklists fouten verminderen in complexe omgevingen.",
-      "relevance": "Direct toepasbaar op maandafsluiting en interne controles.",
-      "url": "https://openlibrary.org/search?q=The%20Checklist%20Manifesto%20Atul%20Gawande",
-      "date": "2026-12-09",
-      "book_id": "thechecklistmanifesto|atulgawande"
-    },
-    {
-      "id": "superforecasting",
-      "title": "Superforecasting",
-      "author": "Philip E. Tetlock en Dan Gardner",
-      "year": 2015,
-      "topic": "Finance",
-      "description": "Onderzoekt welke gewoonten mensen helpen om nauwkeuriger voorspellingen te maken.",
-      "relevance": "Direct relevant voor rolling forecasts en forecast accuracy.",
-      "url": "https://openlibrary.org/search?q=Superforecasting%20Philip%20E.%20Tetlock%20en%20Dan%20Gardner",
-      "date": "2026-12-08",
-      "book_id": "superforecasting|philipetetlockendangardner"
     }
   ],
   "seen": [
@@ -198,6 +186,10 @@
     {
       "id": "gettingthingsdone|davidallen",
       "date": "2026-12-14"
+    },
+    {
+      "id": "theoutsiders|williamnthorndike",
+      "date": "2026-12-16"
     }
   ]
 }
