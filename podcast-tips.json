@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-16T14:34:06.229507+00:00",
+  "updated": "2026-12-17T10:01:29.624658+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "description": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon coyote got a happy ending. Fact checking by Sierra Juarez . Your Next Listen – Catching up with a fired federal worker, a ",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081750/the-year-in-tariff-refunds-corporate-campaign-reform-and-a-cartoon-coyote",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20The%20year%20in%20tariff%20refunds%2C%20corporate%20campaign%20reform%2C%20and%20a%20cartoon%20coyote",
+      "published": "2026-12-17T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|the year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "date": "2026-12-17"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Just how strong is Russia’s economy?",
@@ -44,17 +55,6 @@
       "published": "2026-12-11T11:00:00+00:00",
       "episode_id": "Hard Fork|the chips at the center of everything",
       "date": "2026-12-11"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "How GTA VI could fix the gender gap",
-      "description": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime simulator actually inspire men to do more household chores? One economist hopes so.",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070960/how-gta-vi-could-fix-the-gender-gap",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20How%20GTA%20VI%20could%20fix%20the%20gender%20gap",
-      "published": "2026-12-10T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|how gta vi could fix the gender gap",
-      "date": "2026-12-10"
     }
   ],
   "seen": [
@@ -213,6 +213,10 @@
     {
       "id": "The Indicator from Planet Money|just how strong is russia’s economy?",
       "date": "2026-12-16"
+    },
+    {
+      "id": "The Indicator from Planet Money|the year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "date": "2026-12-17"
     }
   ]
 }
