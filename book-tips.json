@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-16T16:09:45.382793+00:00",
+  "updated": "2026-12-17T11:48:19.675853+00:00",
   "tips": [
+    {
+      "id": "team-topologies",
+      "title": "Team Topologies",
+      "author": "Matthew Skelton en Manuel Pais",
+      "year": 2019,
+      "topic": "Technologie",
+      "description": "Biedt een model om teams en interacties te ontwerpen voor snelle, beheersbare levering.",
+      "relevance": "Interessant voor centrale versus lokale verantwoordelijkheden.",
+      "url": "https://openlibrary.org/search?q=Team%20Topologies%20Matthew%20Skelton%20en%20Manuel%20Pais",
+      "date": "2026-12-17",
+      "book_id": "teamtopologies|matthewskeltonenmanuelpais"
+    },
     {
       "id": "the-outsiders",
       "title": "The Outsiders",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=The%20Age%20of%20AI%20Henry%20Kissinger%2C%20Eric%20Schmidt%20en%20Daniel%20Huttenlocher",
       "date": "2026-12-11",
       "book_id": "theageofai|henrykissingerericschmidtendanielhuttenlocher"
-    },
-    {
-      "id": "working-backwards",
-      "title": "Working Backwards",
-      "author": "Colin Bryar en Bill Carr",
-      "year": 2021,
-      "topic": "Strategie",
-      "description": "Beschrijft management- en innovatieprincipes uit de praktijk van Amazon.",
-      "relevance": "Bruikbaar voor klantgerichte procesverbetering.",
-      "url": "https://openlibrary.org/search?q=Working%20Backwards%20Colin%20Bryar%20en%20Bill%20Carr",
-      "date": "2026-12-10",
-      "book_id": "workingbackwards|colinbryarenbillcarr"
     }
   ],
   "seen": [
@@ -190,6 +190,10 @@
     {
       "id": "theoutsiders|williamnthorndike",
       "date": "2026-12-16"
+    },
+    {
+      "id": "teamtopologies|matthewskeltonenmanuelpais",
+      "date": "2026-12-17"
     }
   ]
 }
