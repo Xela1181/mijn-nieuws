@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-17T10:01:29.624658+00:00",
+  "updated": "2026-12-18T09:49:12.261665+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Holiday spending, Dunesday, and Trump Media goes nuclear",
+      "description": "On Indicators of the week we recap our favorite numbers from the news! Today, we discuss Trump Media’s merger with a nuclear fusion company, a troubling holiday spending trend and a blockbuster Christmas clash. Fact checking by Leyla Doss Your Next Listen – Trump’s new Truth Soci",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083959/holiday-spending-dunesday-and-trump-media-goes-nuclear",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Holiday%20spending%2C%20Dunesday%2C%20and%20Trump%20Media%20goes%20nuclear",
+      "published": "2026-12-18T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|holiday spending, dunesday, and trump media goes nuclear",
+      "date": "2026-12-18"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
@@ -44,17 +55,6 @@
       "published": "2026-12-11T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|less red tape for the grid, no more tiktok for the kids, and a crazy ebay bid",
       "date": "2026-12-12"
-    },
-    {
-      "podcast": "Hard Fork",
-      "title": "The Chips at the Center of Everything",
-      "description": "What is a chip? Why are they so hard to make? And why did Jensen Huang want so badly to sell Nvidia’s chips to China? This week, we sit down with the Times reporters Tripp Mickle and Erin Griffith and The New Yorker’s Gideon Lewis-Kraus to talk about the latest in the Huang and N",
-      "url": "https://www.nytimes.com/column/hard-fork",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%20The%20Chips%20at%20the%20Center%20of%20Everything",
-      "published": "2026-12-11T11:00:00+00:00",
-      "episode_id": "Hard Fork|the chips at the center of everything",
-      "date": "2026-12-11"
     }
   ],
   "seen": [
@@ -217,6 +217,10 @@
     {
       "id": "The Indicator from Planet Money|the year in tariff refunds, corporate campaign reform, and a cartoon coyote",
       "date": "2026-12-17"
+    },
+    {
+      "id": "The Indicator from Planet Money|holiday spending, dunesday, and trump media goes nuclear",
+      "date": "2026-12-18"
     }
   ]
 }
