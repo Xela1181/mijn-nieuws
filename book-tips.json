@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-17T11:48:19.675853+00:00",
+  "updated": "2026-12-18T11:28:53.604400+00:00",
   "tips": [
+    {
+      "id": "competing-in-the-age-of-ai",
+      "title": "Competing in the Age of AI",
+      "author": "Marco Iansiti en Karim R. Lakhani",
+      "year": 2020,
+      "topic": "AI",
+      "description": "Beschrijft hoe digitale platformen, data en algoritmen de structuur van ondernemingen veranderen.",
+      "relevance": "Interessant voor het opschalen van automatisering en governance.",
+      "url": "https://openlibrary.org/search?q=Competing%20in%20the%20Age%20of%20AI%20Marco%20Iansiti%20en%20Karim%20R.%20Lakhani",
+      "date": "2026-12-18",
+      "book_id": "competingintheageofai|marcoiansitienkarimrlakhani"
+    },
     {
       "id": "team-topologies",
       "title": "Team Topologies",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=The%20Five%20Dysfunctions%20of%20a%20Team%20Patrick%20Lencioni",
       "date": "2026-12-12",
       "book_id": "thefivedysfunctionsofateam|patricklencioni"
-    },
-    {
-      "id": "the-age-of-ai",
-      "title": "The Age of AI",
-      "author": "Henry Kissinger, Eric Schmidt en Daniel Huttenlocher",
-      "year": 2021,
-      "topic": "AI",
-      "description": "Bespreekt de gevolgen van AI voor kennis, bestuur, veiligheid en menselijke besluitvorming.",
-      "relevance": "Sterk voor het strategische en maatschappelijke AI-perspectief.",
-      "url": "https://openlibrary.org/search?q=The%20Age%20of%20AI%20Henry%20Kissinger%2C%20Eric%20Schmidt%20en%20Daniel%20Huttenlocher",
-      "date": "2026-12-11",
-      "book_id": "theageofai|henrykissingerericschmidtendanielhuttenlocher"
     }
   ],
   "seen": [
@@ -194,6 +194,10 @@
     {
       "id": "teamtopologies|matthewskeltonenmanuelpais",
       "date": "2026-12-17"
+    },
+    {
+      "id": "competingintheageofai|marcoiansitienkarimrlakhani",
+      "date": "2026-12-18"
     }
   ]
 }
