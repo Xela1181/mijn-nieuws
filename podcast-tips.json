@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-18T09:49:12.261665+00:00",
+  "updated": "2026-12-19T09:23:58.560805+00:00",
   "tips": [
+    {
+      "podcast": "Hard Fork",
+      "title": "2026: The Most Surprising Year Ever in Tech",
+      "description": "First, we’re joined by The Times’s Jonathan Swan to break down Commerce Secretary Howard Lutnick’s appearance in front of the Senate Banking Committee and what it means for investigations into Nvidia. Then, it’s time for our 2026 Year in Review panel: Erin Griffith, Cory Weinberg",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%202026%3A%20The%20Most%20Surprising%20Year%20Ever%20in%20Tech",
+      "published": "2026-12-18T11:00:00+00:00",
+      "episode_id": "Hard Fork|2026: the most surprising year ever in tech",
+      "date": "2026-12-19"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Holiday spending, Dunesday, and Trump Media goes nuclear",
@@ -44,17 +55,6 @@
       "published": "2026-12-14T08:00:04+00:00",
       "episode_id": "The Indicator from Planet Money|does it cost more to be buried next to grandma?",
       "date": "2026-12-14"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
-      "description": "This week’s indicators: Why a permitting bill could lower energy costs, Australia’s social media ban for kids, and GameStop’s bizarre $100 million eBay auction. Fact checking by Leyla Doss. Your Next Listen – GameStop rejected, a troubling loan trend, and no to pre-IPO AI shares ",
-      "url": "https://www.npr.org/2026/12/11/nx-s1-6072957/less-red-tape-for-the-grid-no-more-tiktok-for-the-kids-and-a-crazy-ebay-bid",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Less%20red%20tape%20for%20the%20grid%2C%20no%20more%20TikTok%20for%20the%20kids%2C%20and%20a%20crazy%20eBay%20bid",
-      "published": "2026-12-11T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|less red tape for the grid, no more tiktok for the kids, and a crazy ebay bid",
-      "date": "2026-12-12"
     }
   ],
   "seen": [
@@ -221,6 +221,10 @@
     {
       "id": "The Indicator from Planet Money|holiday spending, dunesday, and trump media goes nuclear",
       "date": "2026-12-18"
+    },
+    {
+      "id": "Hard Fork|2026: the most surprising year ever in tech",
+      "date": "2026-12-19"
     }
   ]
 }
