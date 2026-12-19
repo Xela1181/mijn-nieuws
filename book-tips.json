@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-18T11:28:53.604400+00:00",
+  "updated": "2026-12-19T10:54:03.183706+00:00",
   "tips": [
+    {
+      "id": "the-art-of-statistics",
+      "title": "The Art of Statistics",
+      "author": "David Spiegelhalter",
+      "year": 2019,
+      "topic": "Data",
+      "description": "Legt uit hoe statistische redenering helpt om gegevens en onzekerheid te begrijpen.",
+      "relevance": "Handig voor dashboards, KPI's en AI-analyses.",
+      "url": "https://openlibrary.org/search?q=The%20Art%20of%20Statistics%20David%20Spiegelhalter",
+      "date": "2026-12-19",
+      "book_id": "theartofstatistics|davidspiegelhalter"
+    },
     {
       "id": "competing-in-the-age-of-ai",
       "title": "Competing in the Age of AI",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=Artificial%20Intelligence%3A%20A%20Guide%20for%20Thinking%20Humans%20Melanie%20Mitchell",
       "date": "2026-12-13",
       "book_id": "artificialintelligenceaguideforthinkinghumans|melaniemitchell"
-    },
-    {
-      "id": "the-five-dysfunctions-of-a-team",
-      "title": "The Five Dysfunctions of a Team",
-      "author": "Patrick Lencioni",
-      "year": 2002,
-      "topic": "Leiderschap",
-      "description": "Beschrijft hoe vertrouwen, conflict, betrokkenheid en aanspreekbaarheid teamresultaten beïnvloeden.",
-      "relevance": "Bruikbaar voor samenwerking in Finance en met lokale teams.",
-      "url": "https://openlibrary.org/search?q=The%20Five%20Dysfunctions%20of%20a%20Team%20Patrick%20Lencioni",
-      "date": "2026-12-12",
-      "book_id": "thefivedysfunctionsofateam|patricklencioni"
     }
   ],
   "seen": [
@@ -198,6 +198,10 @@
     {
       "id": "competingintheageofai|marcoiansitienkarimrlakhani",
       "date": "2026-12-18"
+    },
+    {
+      "id": "theartofstatistics|davidspiegelhalter",
+      "date": "2026-12-19"
     }
   ]
 }
