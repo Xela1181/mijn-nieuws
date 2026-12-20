@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T10:54:03.183706+00:00",
+  "updated": "2026-12-20T10:57:12.536931+00:00",
   "tips": [
+    {
+      "id": "the-little-book-of-common-sense-investing",
+      "title": "The Little Book of Common Sense Investing",
+      "author": "John C. Bogle",
+      "year": 2007,
+      "topic": "Beleggen",
+      "description": "Beargumenteert waarom lage kosten en brede indexspreiding op lange termijn belangrijk zijn.",
+      "relevance": "Bruikbaar bij het beoordelen van ETF-allocatie.",
+      "url": "https://openlibrary.org/search?q=The%20Little%20Book%20of%20Common%20Sense%20Investing%20John%20C.%20Bogle",
+      "date": "2026-12-20",
+      "book_id": "thelittlebookofcommonsenseinvesting|johncbogle"
+    },
     {
       "id": "the-art-of-statistics",
       "title": "The Art of Statistics",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=Getting%20Things%20Done%20David%20Allen",
       "date": "2026-12-14",
       "book_id": "gettingthingsdone|davidallen"
-    },
-    {
-      "id": "artificial-intelligence-a-guide-for-thinking-humans",
-      "title": "Artificial Intelligence: A Guide for Thinking Humans",
-      "author": "Melanie Mitchell",
-      "year": 2019,
-      "topic": "AI",
-      "description": "Legt uit wat moderne AI goed kan, waar zij tekortschiet en waarom menselijke intelligentie lastig na te bootsen is.",
-      "relevance": "Biedt een nuchtere basis bij AI-investeringen.",
-      "url": "https://openlibrary.org/search?q=Artificial%20Intelligence%3A%20A%20Guide%20for%20Thinking%20Humans%20Melanie%20Mitchell",
-      "date": "2026-12-13",
-      "book_id": "artificialintelligenceaguideforthinkinghumans|melaniemitchell"
     }
   ],
   "seen": [
@@ -202,6 +202,10 @@
     {
       "id": "theartofstatistics|davidspiegelhalter",
       "date": "2026-12-19"
+    },
+    {
+      "id": "thelittlebookofcommonsenseinvesting|johncbogle",
+      "date": "2026-12-20"
     }
   ]
 }
