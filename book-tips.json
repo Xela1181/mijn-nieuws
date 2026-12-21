@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-20T10:57:12.536931+00:00",
+  "updated": "2026-12-21T13:19:55.003457+00:00",
   "tips": [
+    {
+      "id": "the-devops-handbook",
+      "title": "The DevOps Handbook",
+      "author": "Gene Kim, Jez Humble, Patrick Debois en John Willis",
+      "year": 2016,
+      "topic": "Technologie",
+      "description": "Beschrijft hoe automatisering, feedback en continue verbetering betrouwbare IT-processen ondersteunen.",
+      "relevance": "Geeft ideeën voor beheerste automatisering.",
+      "url": "https://openlibrary.org/search?q=The%20DevOps%20Handbook%20Gene%20Kim%2C%20Jez%20Humble%2C%20Patrick%20Debois%20en%20John%20Willis",
+      "date": "2026-12-21",
+      "book_id": "thedevopshandbook|genekimjezhumblepatrickdeboisenjohnwillis"
+    },
     {
       "id": "the-little-book-of-common-sense-investing",
       "title": "The Little Book of Common Sense Investing",
@@ -60,18 +72,6 @@
       "url": "https://openlibrary.org/search?q=The%20Outsiders%20William%20N.%20Thorndike",
       "date": "2026-12-16",
       "book_id": "theoutsiders|williamnthorndike"
-    },
-    {
-      "id": "getting-things-done",
-      "title": "Getting Things Done",
-      "author": "David Allen",
-      "year": 2001,
-      "topic": "Productiviteit",
-      "description": "Een systeem voor het vastleggen, ordenen en opvolgen van acties en verplichtingen.",
-      "relevance": "Toepasbaar op Planner, teamtaken en governance-cycli.",
-      "url": "https://openlibrary.org/search?q=Getting%20Things%20Done%20David%20Allen",
-      "date": "2026-12-14",
-      "book_id": "gettingthingsdone|davidallen"
     }
   ],
   "seen": [
@@ -206,6 +206,10 @@
     {
       "id": "thelittlebookofcommonsenseinvesting|johncbogle",
       "date": "2026-12-20"
+    },
+    {
+      "id": "thedevopshandbook|genekimjezhumblepatrickdeboisenjohnwillis",
+      "date": "2026-12-21"
     }
   ]
 }
