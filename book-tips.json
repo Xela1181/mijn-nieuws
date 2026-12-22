@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-21T13:19:55.003457+00:00",
+  "updated": "2026-12-22T12:51:35.668036+00:00",
   "tips": [
+    {
+      "id": "slow-productivity",
+      "title": "Slow Productivity",
+      "author": "Cal Newport",
+      "year": 2024,
+      "topic": "Productiviteit",
+      "description": "Pleidooi voor minder gelijktijdige taken, natuurlijke werkritmes en hogere kwaliteit.",
+      "relevance": "Interessant bij het balanceren van operationeel werk en projecten.",
+      "url": "https://openlibrary.org/search?q=Slow%20Productivity%20Cal%20Newport",
+      "date": "2026-12-22",
+      "book_id": "slowproductivity|calnewport"
+    },
     {
       "id": "the-devops-handbook",
       "title": "The DevOps Handbook",
@@ -210,6 +222,10 @@
     {
       "id": "thedevopshandbook|genekimjezhumblepatrickdeboisenjohnwillis",
       "date": "2026-12-21"
+    },
+    {
+      "id": "slowproductivity|calnewport",
+      "date": "2026-12-22"
     }
   ]
 }
