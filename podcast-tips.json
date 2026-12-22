@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-21T10:50:04.317968+00:00",
+  "updated": "2026-12-22T10:26:57.262234+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
+      "description": "Perhaps no business is having a swaggier year than The Cheesecake Factory. From memes to share price, the notoriously expansive American restaurant chain is everywhere in popular culture. How does this affordable fine dining mecca stay winning? Episode description here. Fact chec",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6085752/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Is%20Cheesecake%20Factory%20the%20G.O.A.T.%20of%20restaurant%20chains%3F",
+      "published": "2026-12-22T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|is cheesecake factory the g.o.a.t. of restaurant chains?",
+      "date": "2026-12-22"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Financial prepping in the era of tech outages",
@@ -244,6 +255,10 @@
     {
       "id": "The Indicator from Planet Money|financial prepping in the era of tech outages",
       "date": "2026-12-21"
+    },
+    {
+      "id": "The Indicator from Planet Money|is cheesecake factory the g.o.a.t. of restaurant chains?",
+      "date": "2026-12-22"
     }
   ]
 }
