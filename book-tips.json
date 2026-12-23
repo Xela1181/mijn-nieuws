@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-22T12:51:35.668036+00:00",
+  "updated": "2026-12-23T12:31:23.069237+00:00",
   "tips": [
+    {
+      "id": "same-as-ever",
+      "title": "Same as Ever",
+      "author": "Morgan Housel",
+      "year": 2023,
+      "topic": "Beleggen",
+      "description": "Bespreekt patronen in menselijk gedrag die ondanks economische veranderingen terugkeren.",
+      "relevance": "Biedt perspectief op onzekerheid en risico.",
+      "url": "https://openlibrary.org/search?q=Same%20as%20Ever%20Morgan%20Housel",
+      "date": "2026-12-23",
+      "book_id": "sameasever|morganhousel"
+    },
     {
       "id": "slow-productivity",
       "title": "Slow Productivity",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Team%20Topologies%20Matthew%20Skelton%20en%20Manuel%20Pais",
       "date": "2026-12-17",
       "book_id": "teamtopologies|matthewskeltonenmanuelpais"
-    },
-    {
-      "id": "the-outsiders",
-      "title": "The Outsiders",
-      "author": "William N. Thorndike",
-      "year": 2012,
-      "topic": "Finance",
-      "description": "Analyseert CEO's die uitzonderlijke waarde creëerden via kapitaalallocatie en discipline.",
-      "relevance": "Relevant voor CFO-perspectief en kapitaalbeslissingen.",
-      "url": "https://openlibrary.org/search?q=The%20Outsiders%20William%20N.%20Thorndike",
-      "date": "2026-12-16",
-      "book_id": "theoutsiders|williamnthorndike"
     }
   ],
   "seen": [
@@ -226,6 +226,10 @@
     {
       "id": "slowproductivity|calnewport",
       "date": "2026-12-22"
+    },
+    {
+      "id": "sameasever|morganhousel",
+      "date": "2026-12-23"
     }
   ]
 }
