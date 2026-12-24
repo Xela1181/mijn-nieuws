@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-23T10:22:29.694296+00:00",
+  "updated": "2026-12-24T10:37:12.558214+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
+      "description": "Rage. That’s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times (perpetually experiencing higher call volumes than usual) … shrinkflation! Argh!! What’s going on? On today’s show, unpacking co",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Consumers%20are%20mad%20as%20hell%20and%20aren%27t%20going%20to%20take%20it%20anymore%20%28Encore%29",
+      "published": "2026-12-24T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|consumers are mad as hell and aren't going to take it anymore (encore)",
+      "date": "2026-12-24"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
@@ -66,17 +77,6 @@
       "published": "2026-12-18T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|holiday spending, dunesday, and trump media goes nuclear",
       "date": "2026-12-18"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
-      "description": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon coyote got a happy ending. Fact checking by Sierra Juarez . Your Next Listen – Catching up with a fired federal worker, a ",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081750/the-year-in-tariff-refunds-corporate-campaign-reform-and-a-cartoon-coyote",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20The%20year%20in%20tariff%20refunds%2C%20corporate%20campaign%20reform%2C%20and%20a%20cartoon%20coyote",
-      "published": "2026-12-17T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|the year in tariff refunds, corporate campaign reform, and a cartoon coyote",
-      "date": "2026-12-17"
     }
   ],
   "seen": [
@@ -263,6 +263,10 @@
     {
       "id": "The Indicator from Planet Money|oil, the s&p or 10-year treasury? you pick the indicator of the year!",
       "date": "2026-12-23"
+    },
+    {
+      "id": "The Indicator from Planet Money|consumers are mad as hell and aren't going to take it anymore (encore)",
+      "date": "2026-12-24"
     }
   ]
 }
