@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-23T12:31:23.069237+00:00",
+  "updated": "2026-12-24T12:39:27.109184+00:00",
   "tips": [
+    {
+      "id": "measure-what-matters",
+      "title": "Measure What Matters",
+      "author": "John Doerr",
+      "year": 2018,
+      "topic": "Leiderschap",
+      "description": "Beschrijft het gebruik van objectives en key results om doelen meetbaar te maken.",
+      "relevance": "Relevant voor KPI-frameworks en teamdoelstellingen.",
+      "url": "https://openlibrary.org/search?q=Measure%20What%20Matters%20John%20Doerr",
+      "date": "2026-12-24",
+      "book_id": "measurewhatmatters|johndoerr"
+    },
     {
       "id": "same-as-ever",
       "title": "Same as Ever",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Competing%20in%20the%20Age%20of%20AI%20Marco%20Iansiti%20en%20Karim%20R.%20Lakhani",
       "date": "2026-12-18",
       "book_id": "competingintheageofai|marcoiansitienkarimrlakhani"
-    },
-    {
-      "id": "team-topologies",
-      "title": "Team Topologies",
-      "author": "Matthew Skelton en Manuel Pais",
-      "year": 2019,
-      "topic": "Technologie",
-      "description": "Biedt een model om teams en interacties te ontwerpen voor snelle, beheersbare levering.",
-      "relevance": "Interessant voor centrale versus lokale verantwoordelijkheden.",
-      "url": "https://openlibrary.org/search?q=Team%20Topologies%20Matthew%20Skelton%20en%20Manuel%20Pais",
-      "date": "2026-12-17",
-      "book_id": "teamtopologies|matthewskeltonenmanuelpais"
     }
   ],
   "seen": [
@@ -230,6 +230,10 @@
     {
       "id": "sameasever|morganhousel",
       "date": "2026-12-23"
+    },
+    {
+      "id": "measurewhatmatters|johndoerr",
+      "date": "2026-12-24"
     }
   ]
 }
