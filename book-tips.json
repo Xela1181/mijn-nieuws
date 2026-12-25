@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-24T12:39:27.109184+00:00",
+  "updated": "2026-12-25T12:25:56.457447+00:00",
   "tips": [
+    {
+      "id": "one-up-on-wall-street",
+      "title": "One Up On Wall Street",
+      "author": "Peter Lynch",
+      "year": 1989,
+      "topic": "Beleggen",
+      "description": "Beschrijft hoe particuliere beleggers bedrijven en hun groeiverhaal kritisch kunnen analyseren.",
+      "relevance": "Relevant voor individuele aandelen naast ETF's.",
+      "url": "https://openlibrary.org/search?q=One%20Up%20On%20Wall%20Street%20Peter%20Lynch",
+      "date": "2026-12-25",
+      "book_id": "oneuponwallstreet|peterlynch"
+    },
     {
       "id": "measure-what-matters",
       "title": "Measure What Matters",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=The%20Art%20of%20Statistics%20David%20Spiegelhalter",
       "date": "2026-12-19",
       "book_id": "theartofstatistics|davidspiegelhalter"
-    },
-    {
-      "id": "competing-in-the-age-of-ai",
-      "title": "Competing in the Age of AI",
-      "author": "Marco Iansiti en Karim R. Lakhani",
-      "year": 2020,
-      "topic": "AI",
-      "description": "Beschrijft hoe digitale platformen, data en algoritmen de structuur van ondernemingen veranderen.",
-      "relevance": "Interessant voor het opschalen van automatisering en governance.",
-      "url": "https://openlibrary.org/search?q=Competing%20in%20the%20Age%20of%20AI%20Marco%20Iansiti%20en%20Karim%20R.%20Lakhani",
-      "date": "2026-12-18",
-      "book_id": "competingintheageofai|marcoiansitienkarimrlakhani"
     }
   ],
   "seen": [
@@ -234,6 +234,10 @@
     {
       "id": "measurewhatmatters|johndoerr",
       "date": "2026-12-24"
+    },
+    {
+      "id": "oneuponwallstreet|peterlynch",
+      "date": "2026-12-25"
     }
   ]
 }
