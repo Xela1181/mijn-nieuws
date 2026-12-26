@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-25T12:25:56.457447+00:00",
+  "updated": "2026-12-26T11:48:24.728400+00:00",
   "tips": [
+    {
+      "id": "thinking-fast-and-slow",
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "year": 2011,
+      "topic": "Besluitvorming",
+      "description": "Legt cognitieve biases en de wisselwerking tussen snelle intuïtie en langzame analyse uit.",
+      "relevance": "Relevant voor forecasts, investeringsbesluiten en risico-inschattingen.",
+      "url": "https://openlibrary.org/search?q=Thinking%2C%20Fast%20and%20Slow%20Daniel%20Kahneman",
+      "date": "2026-12-26",
+      "book_id": "thinkingfastandslow|danielkahneman"
+    },
     {
       "id": "one-up-on-wall-street",
       "title": "One Up On Wall Street",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=The%20Little%20Book%20of%20Common%20Sense%20Investing%20John%20C.%20Bogle",
       "date": "2026-12-20",
       "book_id": "thelittlebookofcommonsenseinvesting|johncbogle"
-    },
-    {
-      "id": "the-art-of-statistics",
-      "title": "The Art of Statistics",
-      "author": "David Spiegelhalter",
-      "year": 2019,
-      "topic": "Data",
-      "description": "Legt uit hoe statistische redenering helpt om gegevens en onzekerheid te begrijpen.",
-      "relevance": "Handig voor dashboards, KPI's en AI-analyses.",
-      "url": "https://openlibrary.org/search?q=The%20Art%20of%20Statistics%20David%20Spiegelhalter",
-      "date": "2026-12-19",
-      "book_id": "theartofstatistics|davidspiegelhalter"
     }
   ],
   "seen": [
@@ -238,6 +238,10 @@
     {
       "id": "oneuponwallstreet|peterlynch",
       "date": "2026-12-25"
+    },
+    {
+      "id": "thinkingfastandslow|danielkahneman",
+      "date": "2026-12-26"
     }
   ]
 }
