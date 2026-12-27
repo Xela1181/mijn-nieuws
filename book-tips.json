@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-26T11:48:24.728400+00:00",
+  "updated": "2026-12-27T11:55:39.322611+00:00",
   "tips": [
+    {
+      "id": "essentialism",
+      "title": "Essentialism",
+      "author": "Greg McKeown",
+      "year": 2014,
+      "topic": "Productiviteit",
+      "description": "Biedt een aanpak om bewust minder te doen en energie op het belangrijkste te richten.",
+      "relevance": "Helpt bij het stellen van prioriteiten in een brede rol.",
+      "url": "https://openlibrary.org/search?q=Essentialism%20Greg%20McKeown",
+      "date": "2026-12-27",
+      "book_id": "essentialism|gregmckeown"
+    },
     {
       "id": "thinking-fast-and-slow",
       "title": "Thinking, Fast and Slow",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=The%20DevOps%20Handbook%20Gene%20Kim%2C%20Jez%20Humble%2C%20Patrick%20Debois%20en%20John%20Willis",
       "date": "2026-12-21",
       "book_id": "thedevopshandbook|genekimjezhumblepatrickdeboisenjohnwillis"
-    },
-    {
-      "id": "the-little-book-of-common-sense-investing",
-      "title": "The Little Book of Common Sense Investing",
-      "author": "John C. Bogle",
-      "year": 2007,
-      "topic": "Beleggen",
-      "description": "Beargumenteert waarom lage kosten en brede indexspreiding op lange termijn belangrijk zijn.",
-      "relevance": "Bruikbaar bij het beoordelen van ETF-allocatie.",
-      "url": "https://openlibrary.org/search?q=The%20Little%20Book%20of%20Common%20Sense%20Investing%20John%20C.%20Bogle",
-      "date": "2026-12-20",
-      "book_id": "thelittlebookofcommonsenseinvesting|johncbogle"
     }
   ],
   "seen": [
@@ -242,6 +242,10 @@
     {
       "id": "thinkingfastandslow|danielkahneman",
       "date": "2026-12-26"
+    },
+    {
+      "id": "essentialism|gregmckeown",
+      "date": "2026-12-27"
     }
   ]
 }
