@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:15:38.976639+00:00",
+  "updated": "2026-12-27T10:28:45.330136+00:00",
   "tips": [
     {
       "podcast": "Hard Fork",
@@ -55,17 +55,6 @@
       "published": "2026-12-21T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|financial prepping in the era of tech outages",
       "date": "2026-12-21"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Mike Schur on the economics of TV comedy",
-      "description": "In this extended interview, Mike Schur — co-creator of Parks and Recreation and Brooklyn-Nine-Nine — calls half-hour comedies \"a casualty of our streaming era.\" He argues an industry shift to \"minutes watched\" metrics and the rise of international markets has made sitcoms harder ",
-      "url": "https://feeds.npr.org/510325/podcast.xml",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Mike%20Schur%20on%20the%20economics%20of%20TV%20comedy",
-      "published": "2026-12-19T20:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|mike schur on the economics of tv comedy",
-      "date": "2026-12-20"
     }
   ],
   "seen": [
