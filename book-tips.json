@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-27T11:55:39.322611+00:00",
+  "updated": "2026-12-28T14:38:54.197523+00:00",
   "tips": [
+    {
+      "id": "accelerate",
+      "title": "Accelerate",
+      "author": "Nicole Forsgren, Jez Humble en Gene Kim",
+      "year": 2018,
+      "topic": "Technologie",
+      "description": "Verbindt softwareleveringsprestaties met meetbare organisatie- en teampraktijken.",
+      "relevance": "Relevant voor KPI's en verbetering van IT-dienstverlening.",
+      "url": "https://openlibrary.org/search?q=Accelerate%20Nicole%20Forsgren%2C%20Jez%20Humble%20en%20Gene%20Kim",
+      "date": "2026-12-28",
+      "book_id": "accelerate|nicoleforsgrenjezhumbleengenekim"
+    },
     {
       "id": "essentialism",
       "title": "Essentialism",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Slow%20Productivity%20Cal%20Newport",
       "date": "2026-12-22",
       "book_id": "slowproductivity|calnewport"
-    },
-    {
-      "id": "the-devops-handbook",
-      "title": "The DevOps Handbook",
-      "author": "Gene Kim, Jez Humble, Patrick Debois en John Willis",
-      "year": 2016,
-      "topic": "Technologie",
-      "description": "Beschrijft hoe automatisering, feedback en continue verbetering betrouwbare IT-processen ondersteunen.",
-      "relevance": "Geeft ideeën voor beheerste automatisering.",
-      "url": "https://openlibrary.org/search?q=The%20DevOps%20Handbook%20Gene%20Kim%2C%20Jez%20Humble%2C%20Patrick%20Debois%20en%20John%20Willis",
-      "date": "2026-12-21",
-      "book_id": "thedevopshandbook|genekimjezhumblepatrickdeboisenjohnwillis"
     }
   ],
   "seen": [
@@ -246,6 +246,10 @@
     {
       "id": "essentialism|gregmckeown",
       "date": "2026-12-27"
+    },
+    {
+      "id": "accelerate|nicoleforsgrenjezhumbleengenekim",
+      "date": "2026-12-28"
     }
   ]
 }
