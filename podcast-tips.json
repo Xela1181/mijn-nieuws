@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-28T11:48:58.279365+00:00",
+  "updated": "2026-12-29T11:16:19.759852+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Why are fewer Americans working the night shift? (Encore)",
+      "description": "The night shift isn’t for everyone, but it often means a boost in pay and a foot in the door. Yet a smaller share of Americans are working the graveyard shift than in decades past. Today on the show, where did all the third shift workers go? This episode originally aired March 6,",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6081541/why-are-fewer-americans-working-the-night-shift-encore",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Why%20are%20fewer%20Americans%20working%20the%20night%20shift%3F%20%28Encore%29",
+      "published": "2026-12-29T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|why are fewer americans working the night shift? (encore)",
+      "date": "2026-12-29"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Why Pokémon cards are growing faster than your retirement account (Encore)",
@@ -44,17 +55,6 @@
       "published": "2026-12-23T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|oil, the s&p or 10-year treasury? you pick the indicator of the year!",
       "date": "2026-12-23"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
-      "description": "Perhaps no business is having a swaggier year than The Cheesecake Factory. From memes to share price, the notoriously expansive American restaurant chain is everywhere in popular culture. How does this affordable fine dining mecca stay winning? Episode description here. Fact chec",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6085752/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Is%20Cheesecake%20Factory%20the%20G.O.A.T.%20of%20restaurant%20chains%3F",
-      "published": "2026-12-22T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|is cheesecake factory the g.o.a.t. of restaurant chains?",
-      "date": "2026-12-22"
     }
   ],
   "seen": [
@@ -253,6 +253,10 @@
     {
       "id": "The Indicator from Planet Money|why pokémon cards are growing faster than your retirement account (encore)",
       "date": "2026-12-28"
+    },
+    {
+      "id": "The Indicator from Planet Money|why are fewer americans working the night shift? (encore)",
+      "date": "2026-12-29"
     }
   ]
 }
