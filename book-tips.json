@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-28T14:38:54.197523+00:00",
+  "updated": "2026-12-29T13:46:23.223865+00:00",
   "tips": [
+    {
+      "id": "the-strategy-book",
+      "title": "The Strategy Book",
+      "author": "Max McKeown",
+      "year": 2011,
+      "topic": "Strategie",
+      "description": "Introduceert strategie-instrumenten en manieren om keuzes om te zetten in uitvoering.",
+      "relevance": "Praktische inspiratie voor planning en governance.",
+      "url": "https://openlibrary.org/search?q=The%20Strategy%20Book%20Max%20McKeown",
+      "date": "2026-12-29",
+      "book_id": "thestrategybook|maxmckeown"
+    },
     {
       "id": "accelerate",
       "title": "Accelerate",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Same%20as%20Ever%20Morgan%20Housel",
       "date": "2026-12-23",
       "book_id": "sameasever|morganhousel"
-    },
-    {
-      "id": "slow-productivity",
-      "title": "Slow Productivity",
-      "author": "Cal Newport",
-      "year": 2024,
-      "topic": "Productiviteit",
-      "description": "Pleidooi voor minder gelijktijdige taken, natuurlijke werkritmes en hogere kwaliteit.",
-      "relevance": "Interessant bij het balanceren van operationeel werk en projecten.",
-      "url": "https://openlibrary.org/search?q=Slow%20Productivity%20Cal%20Newport",
-      "date": "2026-12-22",
-      "book_id": "slowproductivity|calnewport"
     }
   ],
   "seen": [
@@ -250,6 +250,10 @@
     {
       "id": "accelerate|nicoleforsgrenjezhumbleengenekim",
       "date": "2026-12-28"
+    },
+    {
+      "id": "thestrategybook|maxmckeown",
+      "date": "2026-12-29"
     }
   ]
 }
