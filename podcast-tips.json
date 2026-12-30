@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-29T11:16:19.759852+00:00",
+  "updated": "2026-12-30T10:54:44.128523+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
+      "description": "When you're in a grocery store nowadays, chances are your data is being collected. But what if that data meant a grocer could charge you a different price than another shopper? On today's show, the evolving price tag. This show originally aired Jan. 7, 2026. Fact checking by Sier",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6081334/can-you-trust-youre-getting-the-same-grocery-prices-as-someone-else-encore",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Can%20you%20trust%20you%27re%20getting%20the%20same%20grocery%20prices%20as%20someone%20else%3F%20%28Encore%29",
+      "published": "2026-12-30T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|can you trust you're getting the same grocery prices as someone else? (encore)",
+      "date": "2026-12-30"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Why are fewer Americans working the night shift? (Encore)",
@@ -44,17 +55,6 @@
       "published": "2026-12-24T08:00:00+00:00",
       "episode_id": "The Indicator from Planet Money|consumers are mad as hell and aren't going to take it anymore (encore)",
       "date": "2026-12-24"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
-      "description": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield? Let us know who made the best argument. Send an email to indicator@npr.org . Fact checking by Sierra Juarez . Your Next Listen –",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Oil%2C%20the%20S%26P%20or%2010-Year%20Treasury%3F%20You%20pick%20the%20Indicator%20of%20the%20Year%21",
-      "published": "2026-12-23T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|oil, the s&p or 10-year treasury? you pick the indicator of the year!",
-      "date": "2026-12-23"
     }
   ],
   "seen": [
@@ -257,6 +257,10 @@
     {
       "id": "The Indicator from Planet Money|why are fewer americans working the night shift? (encore)",
       "date": "2026-12-29"
+    },
+    {
+      "id": "The Indicator from Planet Money|can you trust you're getting the same grocery prices as someone else? (encore)",
+      "date": "2026-12-30"
     }
   ]
 }
