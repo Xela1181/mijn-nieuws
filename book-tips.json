@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-29T13:46:23.223865+00:00",
+  "updated": "2026-12-30T12:58:43.394963+00:00",
   "tips": [
+    {
+      "id": "ai-2041",
+      "title": "AI 2041",
+      "author": "Kai-Fu Lee en Chen Qiufan",
+      "year": 2021,
+      "topic": "AI",
+      "description": "Combineert toekomstverhalen met analyses van mogelijke toepassingen en gevolgen van AI.",
+      "relevance": "Verbreedt het perspectief op technologie buiten de eigen organisatie.",
+      "url": "https://openlibrary.org/search?q=AI%202041%20Kai-Fu%20Lee%20en%20Chen%20Qiufan",
+      "date": "2026-12-30",
+      "book_id": "ai2041|kaifuleeenchenqiufan"
+    },
     {
       "id": "the-strategy-book",
       "title": "The Strategy Book",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Measure%20What%20Matters%20John%20Doerr",
       "date": "2026-12-24",
       "book_id": "measurewhatmatters|johndoerr"
-    },
-    {
-      "id": "same-as-ever",
-      "title": "Same as Ever",
-      "author": "Morgan Housel",
-      "year": 2023,
-      "topic": "Beleggen",
-      "description": "Bespreekt patronen in menselijk gedrag die ondanks economische veranderingen terugkeren.",
-      "relevance": "Biedt perspectief op onzekerheid en risico.",
-      "url": "https://openlibrary.org/search?q=Same%20as%20Ever%20Morgan%20Housel",
-      "date": "2026-12-23",
-      "book_id": "sameasever|morganhousel"
     }
   ],
   "seen": [
@@ -254,6 +254,10 @@
     {
       "id": "thestrategybook|maxmckeown",
       "date": "2026-12-29"
+    },
+    {
+      "id": "ai2041|kaifuleeenchenqiufan",
+      "date": "2026-12-30"
     }
   ]
 }
