@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T10:54:44.128523+00:00",
+  "updated": "2026-12-31T11:14:37.112956+00:00",
   "tips": [
+    {
+      "podcast": "The Indicator from Planet Money",
+      "title": "Why boardinghouses could make a comeback",
+      "description": "There is a burgeoning effort across the U.S. to revive boardinghouses, aka single room occupancy units or SROs, as a solution to the housing crisis. But what happened to them in the first place? We track the disappearance of the first rung of the housing ladder. Fact-checking by ",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6084141/why-boardinghouses-could-make-a-comeback",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Why%20boardinghouses%20could%20make%20a%20comeback",
+      "published": "2026-12-31T08:00:00+00:00",
+      "episode_id": "The Indicator from Planet Money|why boardinghouses could make a comeback",
+      "date": "2026-12-31"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
@@ -44,17 +55,6 @@
       "published": "2026-12-25T11:00:00+00:00",
       "episode_id": "Hard Fork|a spoiler-filled guide to ‘you can see everything’ [re-air]",
       "date": "2026-12-26"
-    },
-    {
-      "podcast": "The Indicator from Planet Money",
-      "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
-      "description": "Rage. That’s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times (perpetually experiencing higher call volumes than usual) … shrinkflation! Argh!! What’s going on? On today’s show, unpacking co",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore",
-      "spotify_url": "",
-      "spotify_search": "https://open.spotify.com/search/The%20Indicator%20from%20Planet%20Money%20Consumers%20are%20mad%20as%20hell%20and%20aren%27t%20going%20to%20take%20it%20anymore%20%28Encore%29",
-      "published": "2026-12-24T08:00:00+00:00",
-      "episode_id": "The Indicator from Planet Money|consumers are mad as hell and aren't going to take it anymore (encore)",
-      "date": "2026-12-24"
     }
   ],
   "seen": [
@@ -261,6 +261,10 @@
     {
       "id": "The Indicator from Planet Money|can you trust you're getting the same grocery prices as someone else? (encore)",
       "date": "2026-12-30"
+    },
+    {
+      "id": "The Indicator from Planet Money|why boardinghouses could make a comeback",
+      "date": "2026-12-31"
     }
   ]
 }
