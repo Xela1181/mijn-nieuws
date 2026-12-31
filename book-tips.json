@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-30T12:58:43.394963+00:00",
+  "updated": "2026-12-31T13:18:16.888413+00:00",
   "tips": [
+    {
+      "id": "the-master-algorithm",
+      "title": "The Master Algorithm",
+      "author": "Pedro Domingos",
+      "year": 2015,
+      "topic": "AI",
+      "description": "Maakt verschillende stromingen binnen machine learning begrijpelijk voor niet-specialisten.",
+      "relevance": "Nuttig om AI-oplossingen kritischer te beoordelen.",
+      "url": "https://openlibrary.org/search?q=The%20Master%20Algorithm%20Pedro%20Domingos",
+      "date": "2026-12-31",
+      "book_id": "themasteralgorithm|pedrodomingos"
+    },
     {
       "id": "ai-2041",
       "title": "AI 2041",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=One%20Up%20On%20Wall%20Street%20Peter%20Lynch",
       "date": "2026-12-25",
       "book_id": "oneuponwallstreet|peterlynch"
-    },
-    {
-      "id": "measure-what-matters",
-      "title": "Measure What Matters",
-      "author": "John Doerr",
-      "year": 2018,
-      "topic": "Leiderschap",
-      "description": "Beschrijft het gebruik van objectives en key results om doelen meetbaar te maken.",
-      "relevance": "Relevant voor KPI-frameworks en teamdoelstellingen.",
-      "url": "https://openlibrary.org/search?q=Measure%20What%20Matters%20John%20Doerr",
-      "date": "2026-12-24",
-      "book_id": "measurewhatmatters|johndoerr"
     }
   ],
   "seen": [
@@ -258,6 +258,10 @@
     {
       "id": "ai2041|kaifuleeenchenqiufan",
       "date": "2026-12-30"
+    },
+    {
+      "id": "themasteralgorithm|pedrodomingos",
+      "date": "2026-12-31"
     }
   ]
 }
