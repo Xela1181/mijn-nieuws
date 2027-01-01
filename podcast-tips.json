@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-31T11:14:37.112956+00:00",
+  "updated": "2027-01-01T11:22:06.543363+00:00",
   "tips": [
+    {
+      "podcast": "Hard Fork",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "description": "Is the singularity coming? Will I.P.O. money transform Silicon Valley into the new global capital for hair transplants? What happens in a polycule when one of the partners is A.I.? Max calls up 11 friends of “Hard Fork” to get their surprising predictions for 2027. Guests: Kevin ",
+      "url": "https://www.nytimes.com/column/hard-fork",
+      "spotify_url": "",
+      "spotify_search": "https://open.spotify.com/search/Hard%20Fork%202026%20Was%20Unpredictable.%202027%20Will%20Be%20Impossible.",
+      "published": "2027-01-01T11:00:00+00:00",
+      "episode_id": "Hard Fork|2026 was unpredictable. 2027 will be impossible.",
+      "date": "2027-01-01"
+    },
     {
       "podcast": "The Indicator from Planet Money",
       "title": "Why boardinghouses could make a comeback",
@@ -265,6 +276,10 @@
     {
       "id": "The Indicator from Planet Money|why boardinghouses could make a comeback",
       "date": "2026-12-31"
+    },
+    {
+      "id": "Hard Fork|2026 was unpredictable. 2027 will be impossible.",
+      "date": "2027-01-01"
     }
   ]
 }
