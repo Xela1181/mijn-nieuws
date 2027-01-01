@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-31T13:18:16.888413+00:00",
+  "updated": "2027-01-01T13:49:41.311519+00:00",
   "tips": [
+    {
+      "id": "atomic-habits",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "year": 2018,
+      "topic": "Persoonlijke ontwikkeling",
+      "description": "Legt uit hoe kleine gedragsveranderingen via systemen en gewoonten blijvend resultaat kunnen geven.",
+      "relevance": "Praktisch voor persoonlijke ontwikkeling en consistente routines.",
+      "url": "https://openlibrary.org/search?q=Atomic%20Habits%20James%20Clear",
+      "date": "2027-01-01",
+      "book_id": "atomichabits|jamesclear"
+    },
     {
       "id": "the-master-algorithm",
       "title": "The Master Algorithm",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Thinking%2C%20Fast%20and%20Slow%20Daniel%20Kahneman",
       "date": "2026-12-26",
       "book_id": "thinkingfastandslow|danielkahneman"
-    },
-    {
-      "id": "one-up-on-wall-street",
-      "title": "One Up On Wall Street",
-      "author": "Peter Lynch",
-      "year": 1989,
-      "topic": "Beleggen",
-      "description": "Beschrijft hoe particuliere beleggers bedrijven en hun groeiverhaal kritisch kunnen analyseren.",
-      "relevance": "Relevant voor individuele aandelen naast ETF's.",
-      "url": "https://openlibrary.org/search?q=One%20Up%20On%20Wall%20Street%20Peter%20Lynch",
-      "date": "2026-12-25",
-      "book_id": "oneuponwallstreet|peterlynch"
     }
   ],
   "seen": [
@@ -262,6 +262,10 @@
     {
       "id": "themasteralgorithm|pedrodomingos",
       "date": "2026-12-31"
+    },
+    {
+      "id": "atomichabits|jamesclear",
+      "date": "2027-01-01"
     }
   ]
 }
