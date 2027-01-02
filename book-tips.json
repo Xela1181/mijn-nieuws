@@ -1,6 +1,18 @@
 {
-  "updated": "2027-01-01T13:49:41.311519+00:00",
+  "updated": "2027-01-02T12:27:20.670006+00:00",
   "tips": [
+    {
+      "id": "the-most-important-thing",
+      "title": "The Most Important Thing",
+      "author": "Howard Marks",
+      "year": 2011,
+      "topic": "Beleggen",
+      "description": "Bundelt inzichten over risicobeheersing, marktcycli en tweede-orde-denken.",
+      "relevance": "Helpt bij het beoordelen van waardering en neerwaarts risico.",
+      "url": "https://openlibrary.org/search?q=The%20Most%20Important%20Thing%20Howard%20Marks",
+      "date": "2027-01-02",
+      "book_id": "themostimportantthing|howardmarks"
+    },
     {
       "id": "atomic-habits",
       "title": "Atomic Habits",
@@ -72,18 +84,6 @@
       "url": "https://openlibrary.org/search?q=Essentialism%20Greg%20McKeown",
       "date": "2026-12-27",
       "book_id": "essentialism|gregmckeown"
-    },
-    {
-      "id": "thinking-fast-and-slow",
-      "title": "Thinking, Fast and Slow",
-      "author": "Daniel Kahneman",
-      "year": 2011,
-      "topic": "Besluitvorming",
-      "description": "Legt cognitieve biases en de wisselwerking tussen snelle intuïtie en langzame analyse uit.",
-      "relevance": "Relevant voor forecasts, investeringsbesluiten en risico-inschattingen.",
-      "url": "https://openlibrary.org/search?q=Thinking%2C%20Fast%20and%20Slow%20Daniel%20Kahneman",
-      "date": "2026-12-26",
-      "book_id": "thinkingfastandslow|danielkahneman"
     }
   ],
   "seen": [
@@ -266,6 +266,10 @@
     {
       "id": "atomichabits|jamesclear",
       "date": "2027-01-01"
+    },
+    {
+      "id": "themostimportantthing|howardmarks",
+      "date": "2027-01-02"
     }
   ]
 }
